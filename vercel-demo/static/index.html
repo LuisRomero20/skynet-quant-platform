@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Una demostración interactiva y reproducible de probabilidades de fútbol por Poisson.">
+  <title>Skynet Quant | Laboratorio de fútbol</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+<main>
+  <header class="masthead">
+    <div class="brand">SKYNET QUANT</div>
+    <a href="https://github.com/LuisRomero20/skynet-quant-platform">Código fuente ↗</a>
+  </header>
+
+  <section class="hero" aria-labelledby="title">
+    <p class="overline"><span class="dot"></span> LABORATORIO / MODELO 01</p>
+    <h1 id="title">Probabilidades<br>de fútbol<span>.</span></h1>
+    <p class="intro">Explora cómo las hipótesis de goles cambian la probabilidad de victoria, empate y derrota. Una demostración del motor estadístico de Skynet Quant, no un pronóstico de partidos reales.</p>
+  </section>
+
+  <section class="workspace" aria-label="Simulador">
+    <div class="panel setup">
+      <span class="overline">01 / SUPUESTOS</span>
+      <h2>Define el escenario</h2>
+      <p>Usa tasas de goles por equipo entre 0 y 5. Son valores de ejemplo, no datos observados.</p>
+      <div class="presets" role="group" aria-label="Escenarios de ejemplo">
+        <button type="button" data-rates="1.6|1.1" aria-pressed="true">Ventaja local</button>
+        <button type="button" data-rates="1.3|1.3" aria-pressed="false">Parejo</button>
+        <button type="button" data-rates="0.8|2.0" aria-pressed="false">Ventaja visitante</button>
+      </div>
+      <form id="scenario" action="/api/simular" method="get">
+        <div class="field">
+          <label for="home">Equipo local</label>
+          <div><input id="home" name="local" type="number" min="0" max="5" step="0.01" inputmode="decimal" required value="1.6"><span aria-hidden="true">goles</span></div>
+        </div>
+        <div class="field">
+          <label for="away">Equipo visitante</label>
+          <div><input id="away" name="visitante" type="number" min="0" max="5" step="0.01" inputmode="decimal" required value="1.1"><span aria-hidden="true">goles</span></div>
+        </div>
+        <button class="primary" type="submit">Calcular probabilidades <span aria-hidden="true">→</span></button>
+      </form>
+    </div>
+
+    <div class="panel results" aria-labelledby="results-title">
+      <span class="overline">02 / ESTIMACIÓN</span>
+      <h2 id="results-title">Resultados del modelo</h2>
+      <p id="status" role="status" aria-live="polite">Preparando la simulación…</p>
+      <div id="figures" hidden>
+        <div class="prob-grid">
+          <span id="p-local-label">Local</span><meter id="p-local" aria-labelledby="p-local-label" min="0" max="1"></meter><b id="v-local"></b>
+          <span id="p-empate-label">Empate</span><meter id="p-empate" aria-labelledby="p-empate-label" min="0" max="1"></meter><b id="v-empate"></b>
+          <span id="p-visitante-label">Visitante</span><meter id="p-visitante" aria-labelledby="p-visitante-label" min="0" max="1"></meter><b id="v-visitante"></b>
+        </div>
+        <h3>Marcadores más probables</h3>
+        <ul class="score-grid" id="scores" aria-label="Marcadores locales y visitantes"></ul>
+      </div>
+    </div>
+  </section>
+  <section class="method" aria-labelledby="method-title">
+    <span class="overline">03 / METODOLOGÍA</span>
+    <h2 id="method-title">Qué mide y qué no</h2>
+    <p>El modelo asigna a cada equipo una distribución de Poisson. Multiplica probabilidades de goles independientes y suma los marcadores por cada resultado. La matriz llega a 32 goles por equipo y se normaliza después de excluir la cola.</p>
+    <p>Las cifras dependen de las tasas elegidas: no reflejan alineaciones, contexto del partido ni calibración con resultados históricos. Este módulo no ejecuta Random Forest ni modifica el proyecto Streamlit original.</p>
+  </section>
+  <noscript><p>Activa JavaScript para ver el gráfico; el formulario también puede mostrar los resultados en JSON.</p></noscript>
+</main>
+</body>
+</html>

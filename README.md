@@ -7,6 +7,7 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-%3E%3D1.37-FF4B4B?logo=streamlit)](https://streamlit.io)
 [![SQLite](https://img.shields.io/badge/SQLite-3-003B57?logo=sqlite)](https://www.sqlite.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-%3E%3D1.4-F7931E?logo=scikit-learn)](https://scikit-learn.org/)
+> **Demo de portafolio para Vercel:** [Laboratorio de fútbol](vercel-demo/README.md), una simulación Poisson aislada del flujo Streamlit.
 
 **🔗 Live Demo:** https://skynet-quant-platform-ad5w7seuajetmp7mcnsip4.streamlit.app/
 
