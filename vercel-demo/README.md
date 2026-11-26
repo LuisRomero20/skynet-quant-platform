@@ -8,7 +8,7 @@ Desde esta carpeta, con Python 3.12:
 
 ```sh
 python -m unittest discover -s tests -v
-python app.py
+python serve_local.py
 ```
 
 Abre http://127.0.0.1:8174. Cambia un supuesto, recalcula y comprueba que las probabilidades cambien. Con ambos valores en cero el resultado es empate al 100 %.
@@ -16,7 +16,7 @@ Abre http://127.0.0.1:8174. Cambia un supuesto, recalcula y comprueba que las pr
 ## Configuración de Vercel
 
 - Repositorio: `LuisRomero20/skynet-quant-platform`. Este código nuevo puede residir inicialmente en una rama de revisión.
-- **Root Directory**: `vercel-demo` (no la raíz del repositorio). Preset **Other**, sin comandos personalizados. Python 3.12 y entrada WSGI `app:app` definidos en `pyproject.toml`. La función sirve sus archivos HTML/CSS/JS; no configurar un directorio de salida independiente.
+- **Root Directory**: `vercel-demo` (no la raíz del repositorio). Preset **Other**, sin comandos personalizados. Python 3.12 definido en `pyproject.toml`. Vercel detecta las funciones Python independientes de `api/`. La configuración incluye `public` como directorio de salida estática; no añadir comandos ni una sobrescritura del directorio desde el panel.
 - Sin variables, provisión externa, disco de escritura ni integraciones.
 - Abrir primero la vista previa y verificar `/`, `/api/salud` y `/api/simular?local=1.6&visitante=1.1`, además de los controles del navegador. No presentar una URL como funcional sin comprobar el flujo.
 - Documentación [Python en Vercel](https://vercel.com/docs/functions/runtimes/python) y [configuración](https://vercel.com/docs/project-configuration).

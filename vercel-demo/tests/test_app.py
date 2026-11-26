@@ -1,18 +1,11 @@
 import json
 import math
 import unittest
-from wsgiref.util import setup_testing_defaults
+from http.client import HTTPConnection
+from threading import Thread
 
-from app import LIMIT, app, forecast
-
-
-def request(path, query="", method="GET"):
-    env = {}
-    setup_testing_defaults(env)
-    env.update(PATH_INFO=path, QUERY_STRING=query, REQUEST_METHOD=method)
-    metadata = []
-    body = b"".join(app(env, lambda status, headers: metadata.extend([status, dict(headers)])))
-    return metadata[0], metadata[1], body
+from api.simular import LIMIT, forecast
+from serve_local import make_server
 
 
 class ModelTest(unittest.TestCase):
@@ -49,30 +42,51 @@ class ModelTest(unittest.TestCase):
 
 
 class RequestTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.server = make_server(port=0)
+        cls.thread = Thread(target=cls.server.serve_forever, daemon=True)
+        cls.thread.start()
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.server.shutdown()
+        cls.thread.join()
+        cls.server.server_close()
+
+    def request(self, path, query="", method="GET"):
+        conn = HTTPConnection(*self.server.server_address, timeout=3)
+        try:
+            conn.request(method, path + ("?" + query if query else ""))
+            response = conn.getresponse()
+            return str(response.status), {key.lower(): value for key, value in response.getheaders()}, response.read()
+        finally:
+            conn.close()
+
     def test_html_and_assets(self):
-        for path, expected in (("/", "text/html"), ("/app.js", "text/javascript"), ("/styles.css", "text/css")):
-            status, headers, body = request(path)
+        for path, expected in (("/", "text/html"), ("/app.js", "javascript"), ("/styles.css", "text/css")):
+            status, headers, body = self.request(path)
             self.assertTrue(status.startswith("200"))
-            self.assertIn(expected, headers["Content-Type"])
-            self.assertIn("connect-src 'self'", headers["Content-Security-Policy"])
+            self.assertIn(expected, headers["content-type"])
+            self.assertIn("connect-src 'self'", headers["content-security-policy"])
             self.assertTrue(body)
 
     def test_api_endpoint(self):
-        status, headers, body = request("/api/simular", "local=1.60&visitante=1.1")
+        status, headers, body = self.request("/api/simular", "local=1.60&visitante=1.1")
         self.assertTrue(status.startswith("200"))
-        self.assertEqual(headers["Cache-Control"], "no-store")
+        self.assertEqual(headers["cache-control"], "no-store")
         self.assertEqual(json.loads(body)["supuestos"], {"local": 1.6, "visitante": 1.1})
 
     def test_invalid_inputs_and_methods(self):
         for query in ("", "local=1", "local=NaN&visitante=1", "local=1&visitante=Infinity", "local=-1&visitante=1",
                       "local=2&visitante=6", "local=1&local=1", "local=&visitante=1", "x=1&visitante=2"):
             with self.subTest(query=query):
-                self.assertTrue(request("/api/simular", query)[0].startswith("400"))
-        self.assertTrue(request("/api/simular", method="POST")[0].startswith("405"))
-        self.assertTrue(request("/api/inexistente")[0].startswith("404"))
+                self.assertTrue(self.request("/api/simular", query)[0].startswith("400"))
+        self.assertTrue(self.request("/api/simular", method="POST")[0].startswith("405"))
+        self.assertTrue(self.request("/api/inexistente")[0].startswith("404"))
 
     def test_health(self):
-        status, headers, body = request("/api/salud")
+        status, headers, body = self.request("/api/salud")
         self.assertTrue(status.startswith("200"))
         self.assertEqual(json.loads(body)["estado"], "ok")
 
