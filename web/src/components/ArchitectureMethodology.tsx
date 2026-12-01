@@ -41,23 +41,23 @@ export default function ArchitectureMethodology() {
             <ol className="grid gap-2 lg:grid-cols-3" aria-label="Offline data processing">
               <li className="rounded-lg border border-indigo-400/20 bg-indigo-400/5 px-3 py-3">
                 <div className="flex items-center gap-2 text-indigo-200"><Database aria-hidden="true" className="h-4 w-4 shrink-0" /><h4 className="text-sm font-semibold">01 · Data preparation</h4></div>
-                <p className="mt-2 text-xs leading-relaxed text-slate-300">Standardize historical matches and team identities. Build point-in-time features and reconstruct Elo ratings.</p>
+                <p className="mt-2 text-xs leading-relaxed text-slate-300">Reconcile World Cup results against FIFA, and rebuild Elo and recent form from earlier matches.</p>
               </li>
               <li className="rounded-lg border border-indigo-400/20 bg-indigo-400/5 px-3 py-3">
                 <div className="flex items-center gap-2 text-indigo-200"><ShieldCheck aria-hidden="true" className="h-4 w-4 shrink-0" /><h4 className="text-sm font-semibold">02 · Quality &amp; models</h4></div>
-                <p className="mt-2 text-xs leading-relaxed text-slate-300">Run data-quality checks and evaluate Random Forest and Poisson outputs against historical results.</p>
+                <p className="mt-2 text-xs leading-relaxed text-slate-300">Select logistic regression or Random Forest on earlier validation data by log loss, then evaluate the selected model on all 104 World Cup matches.</p>
               </li>
               <li className="rounded-lg border border-indigo-400/20 bg-indigo-400/5 px-3 py-3">
                 <div className="flex items-center gap-2 text-indigo-200"><FileJson aria-hidden="true" className="h-4 w-4 shrink-0" /><h4 className="text-sm font-semibold">03 · Export</h4></div>
-                <p className="mt-2 text-xs leading-relaxed text-slate-300">Read prepared Parquet data and serialize tables and metrics as JSON snapshots.</p>
-                <code className="mt-2 block break-all text-[11px] text-indigo-200">scripts/export_web_data.py</code>
+                <p className="mt-2 text-xs leading-relaxed text-slate-300">Export verified fixtures, retrospective probabilities and the evaluation report as JSON.</p>
+                <code className="mt-2 block break-all text-[11px] text-indigo-200">scripts/export_worldcup2026_verified_web.py</code>
               </li>
             </ol>
           </div>
 
           <div className="flex flex-col gap-1 rounded-lg border border-cyan-400/25 bg-cyan-400/10 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
             <div className="flex items-center gap-2 text-sm font-semibold text-cyan-200"><ArrowDown aria-hidden="true" className="h-4 w-4 shrink-0" /> Exported JSON is the handoff</div>
-            <p className="text-xs leading-relaxed text-slate-300"><code>data/export</code> → <code>web/public/data</code></p>
+            <p className="text-xs leading-relaxed text-slate-300"><code>data/verified</code> → <code>web/public/data</code></p>
           </div>
 
           <div className="rounded-lg border border-slate-700/80 bg-[#0A1020] p-4">
