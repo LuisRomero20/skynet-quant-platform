@@ -1,0 +1,386 @@
+[
+  {
+    "code": "ARG",
+    "name_en": "Argentina",
+    "elo": 2029.52,
+    "rank": 1,
+    "name_es": "Argentina",
+    "flag": "🇦🇷"
+  },
+  {
+    "code": "ESP",
+    "name_en": "Spain",
+    "elo": 2004.91,
+    "rank": 2,
+    "name_es": "Spain",
+    "flag": "🇪🇸"
+  },
+  {
+    "code": "FRA",
+    "name_en": "France",
+    "elo": 1954.21,
+    "rank": 3,
+    "name_es": "France",
+    "flag": "🇫🇷"
+  },
+  {
+    "code": "BRA",
+    "name_en": "Brazil",
+    "elo": 1945.3,
+    "rank": 4,
+    "name_es": "Brazil",
+    "flag": "🇧🇷"
+  },
+  {
+    "code": "POR",
+    "name_en": "Portugal",
+    "elo": 1919.69,
+    "rank": 5,
+    "name_es": "Portugal",
+    "flag": "🇵🇹"
+  },
+  {
+    "code": "COL",
+    "name_en": "Colombia",
+    "elo": 1918.24,
+    "rank": 6,
+    "name_es": "Colombia",
+    "flag": "🇨🇴"
+  },
+  {
+    "code": "ENG",
+    "name_en": "England",
+    "elo": 1901.36,
+    "rank": 7,
+    "name_es": "England",
+    "flag": "🏴"
+  },
+  {
+    "code": "GER",
+    "name_en": "Germany",
+    "elo": 1891.61,
+    "rank": 8,
+    "name_es": "Germany",
+    "flag": "🇩🇪"
+  },
+  {
+    "code": "NED",
+    "name_en": "Netherlands",
+    "elo": 1876.61,
+    "rank": 9,
+    "name_es": "Netherlands",
+    "flag": "🇳🇱"
+  },
+  {
+    "code": "ECU",
+    "name_en": "Ecuador",
+    "elo": 1872.69,
+    "rank": 10,
+    "name_es": "Ecuador",
+    "flag": "🇪🇨"
+  },
+  {
+    "code": "JPN",
+    "name_en": "Japan",
+    "elo": 1866.31,
+    "rank": 11,
+    "name_es": "Japan",
+    "flag": "🇯🇵"
+  },
+  {
+    "code": "BEL",
+    "name_en": "Belgium",
+    "elo": 1862.82,
+    "rank": 12,
+    "name_es": "Belgium",
+    "flag": "🇧🇪"
+  },
+  {
+    "code": "MAR",
+    "name_en": "Morocco",
+    "elo": 1857.4,
+    "rank": 13,
+    "name_es": "Morocco",
+    "flag": "🇲🇦"
+  },
+  {
+    "code": "CRO",
+    "name_en": "Croatia",
+    "elo": 1856.45,
+    "rank": 14,
+    "name_es": "Croatia",
+    "flag": "🇭🇷"
+  },
+  {
+    "code": "URU",
+    "name_en": "Uruguay",
+    "elo": 1851.65,
+    "rank": 15,
+    "name_es": "Uruguay",
+    "flag": "🇺🇾"
+  },
+  {
+    "code": "MEX",
+    "name_en": "Mexico",
+    "elo": 1844.18,
+    "rank": 16,
+    "name_es": "Mexico",
+    "flag": "🇲🇽"
+  },
+  {
+    "code": "TUR",
+    "name_en": "Türkiye",
+    "elo": 1819.93,
+    "rank": 17,
+    "name_es": "Türkiye",
+    "flag": "🇹🇷"
+  },
+  {
+    "code": "SUI",
+    "name_en": "Switzerland",
+    "elo": 1814.47,
+    "rank": 18,
+    "name_es": "Switzerland",
+    "flag": "🇨🇭"
+  },
+  {
+    "code": "IRN",
+    "name_en": "IR Iran",
+    "elo": 1812.87,
+    "rank": 19,
+    "name_es": "IR Iran",
+    "flag": "🇮🇷"
+  },
+  {
+    "code": "ALG",
+    "name_en": "Algeria",
+    "elo": 1809.21,
+    "rank": 20,
+    "name_es": "Algeria",
+    "flag": "🇩🇿"
+  },
+  {
+    "code": "SEN",
+    "name_en": "Senegal",
+    "elo": 1808.34,
+    "rank": 21,
+    "name_es": "Senegal",
+    "flag": "🇸🇳"
+  },
+  {
+    "code": "KOR",
+    "name_en": "Korea Republic",
+    "elo": 1792.55,
+    "rank": 22,
+    "name_es": "Korea Republic",
+    "flag": "🇰🇷"
+  },
+  {
+    "code": "AUT",
+    "name_en": "Austria",
+    "elo": 1791.55,
+    "rank": 23,
+    "name_es": "Austria",
+    "flag": "🇦🇹"
+  },
+  {
+    "code": "NOR",
+    "name_en": "Norway",
+    "elo": 1781.4,
+    "rank": 24,
+    "name_es": "Norway",
+    "flag": "🇳🇴"
+  },
+  {
+    "code": "CAN",
+    "name_en": "Canada",
+    "elo": 1779.44,
+    "rank": 25,
+    "name_es": "Canada",
+    "flag": "🇨🇦"
+  },
+  {
+    "code": "PAR",
+    "name_en": "Paraguay",
+    "elo": 1776.74,
+    "rank": 26,
+    "name_es": "Paraguay",
+    "flag": "🇵🇾"
+  },
+  {
+    "code": "AUS",
+    "name_en": "Australia",
+    "elo": 1775.49,
+    "rank": 27,
+    "name_es": "Australia",
+    "flag": "🇦🇺"
+  },
+  {
+    "code": "CIV",
+    "name_en": "Côte d'Ivoire",
+    "elo": 1744.39,
+    "rank": 28,
+    "name_es": "Côte d'Ivoire",
+    "flag": "🇨🇮"
+  },
+  {
+    "code": "USA",
+    "name_en": "USA",
+    "elo": 1740.24,
+    "rank": 29,
+    "name_es": "USA",
+    "flag": "🇺🇸"
+  },
+  {
+    "code": "EGY",
+    "name_en": "Egypt",
+    "elo": 1736.08,
+    "rank": 30,
+    "name_es": "Egypt",
+    "flag": "🇪🇬"
+  },
+  {
+    "code": "CZE",
+    "name_en": "Czechia",
+    "elo": 1727.81,
+    "rank": 31,
+    "name_es": "Czechia",
+    "flag": "🇨🇿"
+  },
+  {
+    "code": "PAN",
+    "name_en": "Panama",
+    "elo": 1723.26,
+    "rank": 32,
+    "name_es": "Panama",
+    "flag": "🇵🇦"
+  },
+  {
+    "code": "UZB",
+    "name_en": "Uzbekistan",
+    "elo": 1719.61,
+    "rank": 33,
+    "name_es": "Uzbekistan",
+    "flag": "🇺🇿"
+  },
+  {
+    "code": "SWE",
+    "name_en": "Sweden",
+    "elo": 1716.03,
+    "rank": 34,
+    "name_es": "Sweden",
+    "flag": "🇸🇪"
+  },
+  {
+    "code": "SCO",
+    "name_en": "Scotland",
+    "elo": 1707.56,
+    "rank": 35,
+    "name_es": "Scotland",
+    "flag": "🏴"
+  },
+  {
+    "code": "TUN",
+    "name_en": "Tunisia",
+    "elo": 1685.17,
+    "rank": 36,
+    "name_es": "Tunisia",
+    "flag": "🇹🇳"
+  },
+  {
+    "code": "IRQ",
+    "name_en": "Iraq",
+    "elo": 1684.44,
+    "rank": 37,
+    "name_es": "Iraq",
+    "flag": "🇮🇶"
+  },
+  {
+    "code": "JOR",
+    "name_en": "Jordan",
+    "elo": 1661.23,
+    "rank": 38,
+    "name_es": "Jordan",
+    "flag": "🇯🇴"
+  },
+  {
+    "code": "COD",
+    "name_en": "Congo DR",
+    "elo": 1654.94,
+    "rank": 39,
+    "name_es": "Congo DR",
+    "flag": "🇨🇩"
+  },
+  {
+    "code": "KSA",
+    "name_en": "Saudi Arabia",
+    "elo": 1637.66,
+    "rank": 40,
+    "name_es": "Saudi Arabia",
+    "flag": "🇸🇦"
+  },
+  {
+    "code": "NZL",
+    "name_en": "New Zealand",
+    "elo": 1617.65,
+    "rank": 41,
+    "name_es": "New Zealand",
+    "flag": "🇳🇿"
+  },
+  {
+    "code": "RSA",
+    "name_en": "South Africa",
+    "elo": 1615.7,
+    "rank": 42,
+    "name_es": "South Africa",
+    "flag": "🇿🇦"
+  },
+  {
+    "code": "HAI",
+    "name_en": "Haiti",
+    "elo": 1615.2,
+    "rank": 43,
+    "name_es": "Haiti",
+    "flag": "🇭🇹"
+  },
+  {
+    "code": "CPV",
+    "name_en": "Cabo Verde",
+    "elo": 1611.05,
+    "rank": 44,
+    "name_es": "Cabo Verde",
+    "flag": "🇨🇻"
+  },
+  {
+    "code": "BIH",
+    "name_en": "Bosnia and Herzegovina",
+    "elo": 1603.14,
+    "rank": 45,
+    "name_es": "Bosnia and Herzegovina",
+    "flag": "🇧🇦"
+  },
+  {
+    "code": "GHA",
+    "name_en": "Ghana",
+    "elo": 1576.04,
+    "rank": 46,
+    "name_es": "Ghana",
+    "flag": "🇬🇭"
+  },
+  {
+    "code": "QAT",
+    "name_en": "Qatar",
+    "elo": 1558.05,
+    "rank": 47,
+    "name_es": "Qatar",
+    "flag": "🇶🇦"
+  },
+  {
+    "code": "CUW",
+    "name_en": "Curaçao",
+    "elo": 1511.33,
+    "rank": 48,
+    "name_es": "Curaçao",
+    "flag": "🇨🇼"
+  }
+]

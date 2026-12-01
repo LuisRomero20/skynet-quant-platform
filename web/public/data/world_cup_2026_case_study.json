@@ -1,0 +1,1936 @@
+{
+  "schema_version": 1,
+  "tournament": "FIFA World Cup 2026",
+  "verification_date": "2026-12-01",
+  "verification": "Teams, final match score and shootouts reconciled 104/104 with FIFA Training Centre. Dates, kickoff times and 90-minute / extra-time splits sourced from the pinned OpenFootball JSON; scores are verified at the final whistle including extra time where applicable. Independent reconciliation, not a FIFA certification.",
+  "sources": {
+    "fifa": {
+      "group": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+      "knockout": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    "calendar": {
+      "url": "https://github.com/openfootball/worldcup.json/blob/master/2026/worldcup.json",
+      "git_blob_sha": "a99c2098b1cfaa5d3be08bf1ac60d68612925655"
+    }
+  },
+  "counts": {
+    "total": 104,
+    "groups": 72,
+    "knockouts": 32,
+    "teams": 48,
+    "goals_excluding_shootouts": 308
+  },
+  "matches": [
+    {
+      "match_id": "WC26:2026-06-11:KOR:CZE",
+      "fifa_match_number": null,
+      "date_local": "2026-06-11",
+      "kickoff_local": "20:00 UTC-6",
+      "stage": "Group A",
+      "home": "Korea Republic",
+      "home_code": "KOR",
+      "away": "Czechia",
+      "away_code": "CZE",
+      "score_90": [
+        2,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-11:MEX:RSA",
+      "fifa_match_number": null,
+      "date_local": "2026-06-11",
+      "kickoff_local": "13:00 UTC-6",
+      "stage": "Group A",
+      "home": "Mexico",
+      "home_code": "MEX",
+      "away": "South Africa",
+      "away_code": "RSA",
+      "score_90": [
+        2,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-12:CAN:BIH",
+      "fifa_match_number": null,
+      "date_local": "2026-06-12",
+      "kickoff_local": "15:00 UTC-4",
+      "stage": "Group B",
+      "home": "Canada",
+      "home_code": "CAN",
+      "away": "Bosnia and Herzegovina",
+      "away_code": "BIH",
+      "score_90": [
+        1,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-12:USA:PAR",
+      "fifa_match_number": null,
+      "date_local": "2026-06-12",
+      "kickoff_local": "18:00 UTC-7",
+      "stage": "Group D",
+      "home": "USA",
+      "home_code": "USA",
+      "away": "Paraguay",
+      "away_code": "PAR",
+      "score_90": [
+        4,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-13:AUS:TUR",
+      "fifa_match_number": null,
+      "date_local": "2026-06-13",
+      "kickoff_local": "21:00 UTC-7",
+      "stage": "Group D",
+      "home": "Australia",
+      "home_code": "AUS",
+      "away": "Türkiye",
+      "away_code": "TUR",
+      "score_90": [
+        2,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-13:BRA:MAR",
+      "fifa_match_number": null,
+      "date_local": "2026-06-13",
+      "kickoff_local": "18:00 UTC-4",
+      "stage": "Group C",
+      "home": "Brazil",
+      "home_code": "BRA",
+      "away": "Morocco",
+      "away_code": "MAR",
+      "score_90": [
+        1,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-13:HAI:SCO",
+      "fifa_match_number": null,
+      "date_local": "2026-06-13",
+      "kickoff_local": "21:00 UTC-4",
+      "stage": "Group C",
+      "home": "Haiti",
+      "home_code": "HAI",
+      "away": "Scotland",
+      "away_code": "SCO",
+      "score_90": [
+        0,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-13:QAT:SUI",
+      "fifa_match_number": null,
+      "date_local": "2026-06-13",
+      "kickoff_local": "12:00 UTC-7",
+      "stage": "Group B",
+      "home": "Qatar",
+      "home_code": "QAT",
+      "away": "Switzerland",
+      "away_code": "SUI",
+      "score_90": [
+        1,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-14:CIV:ECU",
+      "fifa_match_number": null,
+      "date_local": "2026-06-14",
+      "kickoff_local": "19:00 UTC-4",
+      "stage": "Group E",
+      "home": "Côte d'Ivoire",
+      "home_code": "CIV",
+      "away": "Ecuador",
+      "away_code": "ECU",
+      "score_90": [
+        1,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-14:GER:CUW",
+      "fifa_match_number": null,
+      "date_local": "2026-06-14",
+      "kickoff_local": "12:00 UTC-5",
+      "stage": "Group E",
+      "home": "Germany",
+      "home_code": "GER",
+      "away": "Curaçao",
+      "away_code": "CUW",
+      "score_90": [
+        7,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-14:NED:JPN",
+      "fifa_match_number": null,
+      "date_local": "2026-06-14",
+      "kickoff_local": "15:00 UTC-5",
+      "stage": "Group F",
+      "home": "Netherlands",
+      "home_code": "NED",
+      "away": "Japan",
+      "away_code": "JPN",
+      "score_90": [
+        2,
+        2
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-14:SWE:TUN",
+      "fifa_match_number": null,
+      "date_local": "2026-06-14",
+      "kickoff_local": "20:00 UTC-6",
+      "stage": "Group F",
+      "home": "Sweden",
+      "home_code": "SWE",
+      "away": "Tunisia",
+      "away_code": "TUN",
+      "score_90": [
+        5,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-15:BEL:EGY",
+      "fifa_match_number": null,
+      "date_local": "2026-06-15",
+      "kickoff_local": "12:00 UTC-7",
+      "stage": "Group G",
+      "home": "Belgium",
+      "home_code": "BEL",
+      "away": "Egypt",
+      "away_code": "EGY",
+      "score_90": [
+        1,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-15:ESP:CPV",
+      "fifa_match_number": null,
+      "date_local": "2026-06-15",
+      "kickoff_local": "12:00 UTC-4",
+      "stage": "Group H",
+      "home": "Spain",
+      "home_code": "ESP",
+      "away": "Cabo Verde",
+      "away_code": "CPV",
+      "score_90": [
+        0,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-15:IRN:NZL",
+      "fifa_match_number": null,
+      "date_local": "2026-06-15",
+      "kickoff_local": "18:00 UTC-7",
+      "stage": "Group G",
+      "home": "IR Iran",
+      "home_code": "IRN",
+      "away": "New Zealand",
+      "away_code": "NZL",
+      "score_90": [
+        2,
+        2
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-15:KSA:URU",
+      "fifa_match_number": null,
+      "date_local": "2026-06-15",
+      "kickoff_local": "18:00 UTC-4",
+      "stage": "Group H",
+      "home": "Saudi Arabia",
+      "home_code": "KSA",
+      "away": "Uruguay",
+      "away_code": "URU",
+      "score_90": [
+        1,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-16:ARG:ALG",
+      "fifa_match_number": null,
+      "date_local": "2026-06-16",
+      "kickoff_local": "20:00 UTC-5",
+      "stage": "Group J",
+      "home": "Argentina",
+      "home_code": "ARG",
+      "away": "Algeria",
+      "away_code": "ALG",
+      "score_90": [
+        3,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-16:AUT:JOR",
+      "fifa_match_number": null,
+      "date_local": "2026-06-16",
+      "kickoff_local": "21:00 UTC-7",
+      "stage": "Group J",
+      "home": "Austria",
+      "home_code": "AUT",
+      "away": "Jordan",
+      "away_code": "JOR",
+      "score_90": [
+        3,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-16:FRA:SEN",
+      "fifa_match_number": null,
+      "date_local": "2026-06-16",
+      "kickoff_local": "15:00 UTC-4",
+      "stage": "Group I",
+      "home": "France",
+      "home_code": "FRA",
+      "away": "Senegal",
+      "away_code": "SEN",
+      "score_90": [
+        3,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-16:IRQ:NOR",
+      "fifa_match_number": null,
+      "date_local": "2026-06-16",
+      "kickoff_local": "18:00 UTC-4",
+      "stage": "Group I",
+      "home": "Iraq",
+      "home_code": "IRQ",
+      "away": "Norway",
+      "away_code": "NOR",
+      "score_90": [
+        1,
+        4
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-17:ENG:CRO",
+      "fifa_match_number": null,
+      "date_local": "2026-06-17",
+      "kickoff_local": "15:00 UTC-5",
+      "stage": "Group L",
+      "home": "England",
+      "home_code": "ENG",
+      "away": "Croatia",
+      "away_code": "CRO",
+      "score_90": [
+        4,
+        2
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-17:GHA:PAN",
+      "fifa_match_number": null,
+      "date_local": "2026-06-17",
+      "kickoff_local": "19:00 UTC-4",
+      "stage": "Group L",
+      "home": "Ghana",
+      "home_code": "GHA",
+      "away": "Panama",
+      "away_code": "PAN",
+      "score_90": [
+        1,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-17:POR:COD",
+      "fifa_match_number": null,
+      "date_local": "2026-06-17",
+      "kickoff_local": "12:00 UTC-5",
+      "stage": "Group K",
+      "home": "Portugal",
+      "home_code": "POR",
+      "away": "Congo DR",
+      "away_code": "COD",
+      "score_90": [
+        1,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-17:UZB:COL",
+      "fifa_match_number": null,
+      "date_local": "2026-06-17",
+      "kickoff_local": "20:00 UTC-6",
+      "stage": "Group K",
+      "home": "Uzbekistan",
+      "home_code": "UZB",
+      "away": "Colombia",
+      "away_code": "COL",
+      "score_90": [
+        1,
+        3
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-18:CAN:QAT",
+      "fifa_match_number": null,
+      "date_local": "2026-06-18",
+      "kickoff_local": "15:00 UTC-7",
+      "stage": "Group B",
+      "home": "Canada",
+      "home_code": "CAN",
+      "away": "Qatar",
+      "away_code": "QAT",
+      "score_90": [
+        6,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-18:CZE:RSA",
+      "fifa_match_number": null,
+      "date_local": "2026-06-18",
+      "kickoff_local": "12:00 UTC-4",
+      "stage": "Group A",
+      "home": "Czechia",
+      "home_code": "CZE",
+      "away": "South Africa",
+      "away_code": "RSA",
+      "score_90": [
+        1,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-18:MEX:KOR",
+      "fifa_match_number": null,
+      "date_local": "2026-06-18",
+      "kickoff_local": "19:00 UTC-6",
+      "stage": "Group A",
+      "home": "Mexico",
+      "home_code": "MEX",
+      "away": "Korea Republic",
+      "away_code": "KOR",
+      "score_90": [
+        1,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-18:SUI:BIH",
+      "fifa_match_number": null,
+      "date_local": "2026-06-18",
+      "kickoff_local": "12:00 UTC-7",
+      "stage": "Group B",
+      "home": "Switzerland",
+      "home_code": "SUI",
+      "away": "Bosnia and Herzegovina",
+      "away_code": "BIH",
+      "score_90": [
+        4,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-19:BRA:HAI",
+      "fifa_match_number": null,
+      "date_local": "2026-06-19",
+      "kickoff_local": "20:30 UTC-4",
+      "stage": "Group C",
+      "home": "Brazil",
+      "home_code": "BRA",
+      "away": "Haiti",
+      "away_code": "HAI",
+      "score_90": [
+        3,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-19:SCO:MAR",
+      "fifa_match_number": null,
+      "date_local": "2026-06-19",
+      "kickoff_local": "18:00 UTC-4",
+      "stage": "Group C",
+      "home": "Scotland",
+      "home_code": "SCO",
+      "away": "Morocco",
+      "away_code": "MAR",
+      "score_90": [
+        0,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-19:TUR:PAR",
+      "fifa_match_number": null,
+      "date_local": "2026-06-19",
+      "kickoff_local": "20:00 UTC-7",
+      "stage": "Group D",
+      "home": "Türkiye",
+      "home_code": "TUR",
+      "away": "Paraguay",
+      "away_code": "PAR",
+      "score_90": [
+        0,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-19:USA:AUS",
+      "fifa_match_number": null,
+      "date_local": "2026-06-19",
+      "kickoff_local": "12:00 UTC-7",
+      "stage": "Group D",
+      "home": "USA",
+      "home_code": "USA",
+      "away": "Australia",
+      "away_code": "AUS",
+      "score_90": [
+        2,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-20:ECU:CUW",
+      "fifa_match_number": null,
+      "date_local": "2026-06-20",
+      "kickoff_local": "19:00 UTC-5",
+      "stage": "Group E",
+      "home": "Ecuador",
+      "home_code": "ECU",
+      "away": "Curaçao",
+      "away_code": "CUW",
+      "score_90": [
+        0,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-20:GER:CIV",
+      "fifa_match_number": null,
+      "date_local": "2026-06-20",
+      "kickoff_local": "16:00 UTC-4",
+      "stage": "Group E",
+      "home": "Germany",
+      "home_code": "GER",
+      "away": "Côte d'Ivoire",
+      "away_code": "CIV",
+      "score_90": [
+        2,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-20:NED:SWE",
+      "fifa_match_number": null,
+      "date_local": "2026-06-20",
+      "kickoff_local": "12:00 UTC-5",
+      "stage": "Group F",
+      "home": "Netherlands",
+      "home_code": "NED",
+      "away": "Sweden",
+      "away_code": "SWE",
+      "score_90": [
+        5,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-20:TUN:JPN",
+      "fifa_match_number": null,
+      "date_local": "2026-06-20",
+      "kickoff_local": "22:00 UTC-6",
+      "stage": "Group F",
+      "home": "Tunisia",
+      "home_code": "TUN",
+      "away": "Japan",
+      "away_code": "JPN",
+      "score_90": [
+        0,
+        4
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-21:BEL:IRN",
+      "fifa_match_number": null,
+      "date_local": "2026-06-21",
+      "kickoff_local": "12:00 UTC-7",
+      "stage": "Group G",
+      "home": "Belgium",
+      "home_code": "BEL",
+      "away": "IR Iran",
+      "away_code": "IRN",
+      "score_90": [
+        0,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-21:ESP:KSA",
+      "fifa_match_number": null,
+      "date_local": "2026-06-21",
+      "kickoff_local": "12:00 UTC-4",
+      "stage": "Group H",
+      "home": "Spain",
+      "home_code": "ESP",
+      "away": "Saudi Arabia",
+      "away_code": "KSA",
+      "score_90": [
+        4,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-21:NZL:EGY",
+      "fifa_match_number": null,
+      "date_local": "2026-06-21",
+      "kickoff_local": "18:00 UTC-7",
+      "stage": "Group G",
+      "home": "New Zealand",
+      "home_code": "NZL",
+      "away": "Egypt",
+      "away_code": "EGY",
+      "score_90": [
+        1,
+        3
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-21:URU:CPV",
+      "fifa_match_number": null,
+      "date_local": "2026-06-21",
+      "kickoff_local": "18:00 UTC-4",
+      "stage": "Group H",
+      "home": "Uruguay",
+      "home_code": "URU",
+      "away": "Cabo Verde",
+      "away_code": "CPV",
+      "score_90": [
+        2,
+        2
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-22:ARG:AUT",
+      "fifa_match_number": null,
+      "date_local": "2026-06-22",
+      "kickoff_local": "12:00 UTC-5",
+      "stage": "Group J",
+      "home": "Argentina",
+      "home_code": "ARG",
+      "away": "Austria",
+      "away_code": "AUT",
+      "score_90": [
+        2,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-22:FRA:IRQ",
+      "fifa_match_number": null,
+      "date_local": "2026-06-22",
+      "kickoff_local": "17:00 UTC-4",
+      "stage": "Group I",
+      "home": "France",
+      "home_code": "FRA",
+      "away": "Iraq",
+      "away_code": "IRQ",
+      "score_90": [
+        3,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-22:JOR:ALG",
+      "fifa_match_number": null,
+      "date_local": "2026-06-22",
+      "kickoff_local": "20:00 UTC-7",
+      "stage": "Group J",
+      "home": "Jordan",
+      "home_code": "JOR",
+      "away": "Algeria",
+      "away_code": "ALG",
+      "score_90": [
+        1,
+        2
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-22:NOR:SEN",
+      "fifa_match_number": null,
+      "date_local": "2026-06-22",
+      "kickoff_local": "20:00 UTC-4",
+      "stage": "Group I",
+      "home": "Norway",
+      "home_code": "NOR",
+      "away": "Senegal",
+      "away_code": "SEN",
+      "score_90": [
+        3,
+        2
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-23:COL:COD",
+      "fifa_match_number": null,
+      "date_local": "2026-06-23",
+      "kickoff_local": "20:00 UTC-6",
+      "stage": "Group K",
+      "home": "Colombia",
+      "home_code": "COL",
+      "away": "Congo DR",
+      "away_code": "COD",
+      "score_90": [
+        1,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-23:ENG:GHA",
+      "fifa_match_number": null,
+      "date_local": "2026-06-23",
+      "kickoff_local": "16:00 UTC-4",
+      "stage": "Group L",
+      "home": "England",
+      "home_code": "ENG",
+      "away": "Ghana",
+      "away_code": "GHA",
+      "score_90": [
+        0,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-23:PAN:CRO",
+      "fifa_match_number": null,
+      "date_local": "2026-06-23",
+      "kickoff_local": "19:00 UTC-4",
+      "stage": "Group L",
+      "home": "Panama",
+      "home_code": "PAN",
+      "away": "Croatia",
+      "away_code": "CRO",
+      "score_90": [
+        0,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-23:POR:UZB",
+      "fifa_match_number": null,
+      "date_local": "2026-06-23",
+      "kickoff_local": "12:00 UTC-5",
+      "stage": "Group K",
+      "home": "Portugal",
+      "home_code": "POR",
+      "away": "Uzbekistan",
+      "away_code": "UZB",
+      "score_90": [
+        5,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-24:BIH:QAT",
+      "fifa_match_number": null,
+      "date_local": "2026-06-24",
+      "kickoff_local": "12:00 UTC-7",
+      "stage": "Group B",
+      "home": "Bosnia and Herzegovina",
+      "home_code": "BIH",
+      "away": "Qatar",
+      "away_code": "QAT",
+      "score_90": [
+        3,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-24:CZE:MEX",
+      "fifa_match_number": null,
+      "date_local": "2026-06-24",
+      "kickoff_local": "19:00 UTC-6",
+      "stage": "Group A",
+      "home": "Czechia",
+      "home_code": "CZE",
+      "away": "Mexico",
+      "away_code": "MEX",
+      "score_90": [
+        0,
+        3
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-24:MAR:HAI",
+      "fifa_match_number": null,
+      "date_local": "2026-06-24",
+      "kickoff_local": "18:00 UTC-4",
+      "stage": "Group C",
+      "home": "Morocco",
+      "home_code": "MAR",
+      "away": "Haiti",
+      "away_code": "HAI",
+      "score_90": [
+        4,
+        2
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-24:RSA:KOR",
+      "fifa_match_number": null,
+      "date_local": "2026-06-24",
+      "kickoff_local": "19:00 UTC-6",
+      "stage": "Group A",
+      "home": "South Africa",
+      "home_code": "RSA",
+      "away": "Korea Republic",
+      "away_code": "KOR",
+      "score_90": [
+        1,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-24:SCO:BRA",
+      "fifa_match_number": null,
+      "date_local": "2026-06-24",
+      "kickoff_local": "18:00 UTC-4",
+      "stage": "Group C",
+      "home": "Scotland",
+      "home_code": "SCO",
+      "away": "Brazil",
+      "away_code": "BRA",
+      "score_90": [
+        0,
+        3
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-24:SUI:CAN",
+      "fifa_match_number": null,
+      "date_local": "2026-06-24",
+      "kickoff_local": "12:00 UTC-7",
+      "stage": "Group B",
+      "home": "Switzerland",
+      "home_code": "SUI",
+      "away": "Canada",
+      "away_code": "CAN",
+      "score_90": [
+        2,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-25:CUW:CIV",
+      "fifa_match_number": null,
+      "date_local": "2026-06-25",
+      "kickoff_local": "16:00 UTC-4",
+      "stage": "Group E",
+      "home": "Curaçao",
+      "home_code": "CUW",
+      "away": "Côte d'Ivoire",
+      "away_code": "CIV",
+      "score_90": [
+        0,
+        2
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-25:ECU:GER",
+      "fifa_match_number": null,
+      "date_local": "2026-06-25",
+      "kickoff_local": "16:00 UTC-4",
+      "stage": "Group E",
+      "home": "Ecuador",
+      "home_code": "ECU",
+      "away": "Germany",
+      "away_code": "GER",
+      "score_90": [
+        2,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-25:JPN:SWE",
+      "fifa_match_number": null,
+      "date_local": "2026-06-25",
+      "kickoff_local": "18:00 UTC-5",
+      "stage": "Group F",
+      "home": "Japan",
+      "home_code": "JPN",
+      "away": "Sweden",
+      "away_code": "SWE",
+      "score_90": [
+        1,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-25:PAR:AUS",
+      "fifa_match_number": null,
+      "date_local": "2026-06-25",
+      "kickoff_local": "19:00 UTC-7",
+      "stage": "Group D",
+      "home": "Paraguay",
+      "home_code": "PAR",
+      "away": "Australia",
+      "away_code": "AUS",
+      "score_90": [
+        0,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-25:TUN:NED",
+      "fifa_match_number": null,
+      "date_local": "2026-06-25",
+      "kickoff_local": "18:00 UTC-5",
+      "stage": "Group F",
+      "home": "Tunisia",
+      "home_code": "TUN",
+      "away": "Netherlands",
+      "away_code": "NED",
+      "score_90": [
+        1,
+        3
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-25:TUR:USA",
+      "fifa_match_number": null,
+      "date_local": "2026-06-25",
+      "kickoff_local": "19:00 UTC-7",
+      "stage": "Group D",
+      "home": "Türkiye",
+      "home_code": "TUR",
+      "away": "USA",
+      "away_code": "USA",
+      "score_90": [
+        3,
+        2
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-26:CPV:KSA",
+      "fifa_match_number": null,
+      "date_local": "2026-06-26",
+      "kickoff_local": "19:00 UTC-5",
+      "stage": "Group H",
+      "home": "Cabo Verde",
+      "home_code": "CPV",
+      "away": "Saudi Arabia",
+      "away_code": "KSA",
+      "score_90": [
+        0,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-26:EGY:IRN",
+      "fifa_match_number": null,
+      "date_local": "2026-06-26",
+      "kickoff_local": "20:00 UTC-7",
+      "stage": "Group G",
+      "home": "Egypt",
+      "home_code": "EGY",
+      "away": "IR Iran",
+      "away_code": "IRN",
+      "score_90": [
+        1,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-26:NOR:FRA",
+      "fifa_match_number": null,
+      "date_local": "2026-06-26",
+      "kickoff_local": "15:00 UTC-4",
+      "stage": "Group I",
+      "home": "Norway",
+      "home_code": "NOR",
+      "away": "France",
+      "away_code": "FRA",
+      "score_90": [
+        1,
+        4
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-26:NZL:BEL",
+      "fifa_match_number": null,
+      "date_local": "2026-06-26",
+      "kickoff_local": "20:00 UTC-7",
+      "stage": "Group G",
+      "home": "New Zealand",
+      "home_code": "NZL",
+      "away": "Belgium",
+      "away_code": "BEL",
+      "score_90": [
+        1,
+        5
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-26:SEN:IRQ",
+      "fifa_match_number": null,
+      "date_local": "2026-06-26",
+      "kickoff_local": "15:00 UTC-4",
+      "stage": "Group I",
+      "home": "Senegal",
+      "home_code": "SEN",
+      "away": "Iraq",
+      "away_code": "IRQ",
+      "score_90": [
+        5,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-26:URU:ESP",
+      "fifa_match_number": null,
+      "date_local": "2026-06-26",
+      "kickoff_local": "18:00 UTC-6",
+      "stage": "Group H",
+      "home": "Uruguay",
+      "home_code": "URU",
+      "away": "Spain",
+      "away_code": "ESP",
+      "score_90": [
+        0,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-27:ALG:AUT",
+      "fifa_match_number": null,
+      "date_local": "2026-06-27",
+      "kickoff_local": "21:00 UTC-5",
+      "stage": "Group J",
+      "home": "Algeria",
+      "home_code": "ALG",
+      "away": "Austria",
+      "away_code": "AUT",
+      "score_90": [
+        3,
+        3
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-27:COD:UZB",
+      "fifa_match_number": null,
+      "date_local": "2026-06-27",
+      "kickoff_local": "19:30 UTC-4",
+      "stage": "Group K",
+      "home": "Congo DR",
+      "home_code": "COD",
+      "away": "Uzbekistan",
+      "away_code": "UZB",
+      "score_90": [
+        3,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-27:COL:POR",
+      "fifa_match_number": null,
+      "date_local": "2026-06-27",
+      "kickoff_local": "19:30 UTC-4",
+      "stage": "Group K",
+      "home": "Colombia",
+      "home_code": "COL",
+      "away": "Portugal",
+      "away_code": "POR",
+      "score_90": [
+        0,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-27:CRO:GHA",
+      "fifa_match_number": null,
+      "date_local": "2026-06-27",
+      "kickoff_local": "17:00 UTC-4",
+      "stage": "Group L",
+      "home": "Croatia",
+      "home_code": "CRO",
+      "away": "Ghana",
+      "away_code": "GHA",
+      "score_90": [
+        2,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-27:JOR:ARG",
+      "fifa_match_number": null,
+      "date_local": "2026-06-27",
+      "kickoff_local": "21:00 UTC-5",
+      "stage": "Group J",
+      "home": "Jordan",
+      "home_code": "JOR",
+      "away": "Argentina",
+      "away_code": "ARG",
+      "score_90": [
+        1,
+        3
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-27:PAN:ENG",
+      "fifa_match_number": null,
+      "date_local": "2026-06-27",
+      "kickoff_local": "17:00 UTC-4",
+      "stage": "Group L",
+      "home": "Panama",
+      "home_code": "PAN",
+      "away": "England",
+      "away_code": "ENG",
+      "score_90": [
+        0,
+        2
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php"
+    },
+    {
+      "match_id": "WC26:2026-06-28:RSA:CAN",
+      "fifa_match_number": 73,
+      "date_local": "2026-06-28",
+      "kickoff_local": "12:00 UTC-7",
+      "stage": "Round of 32",
+      "home": "South Africa",
+      "home_code": "RSA",
+      "away": "Canada",
+      "away_code": "CAN",
+      "score_90": [
+        0,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-06-29:GER:PAR",
+      "fifa_match_number": 74,
+      "date_local": "2026-06-29",
+      "kickoff_local": "16:30 UTC-4",
+      "stage": "Round of 32",
+      "home": "Germany",
+      "home_code": "GER",
+      "away": "Paraguay",
+      "away_code": "PAR",
+      "score_90": [
+        1,
+        1
+      ],
+      "score_after_extra_time": [
+        1,
+        1
+      ],
+      "penalties": [
+        3,
+        4
+      ],
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-06-29:NED:MAR",
+      "fifa_match_number": 75,
+      "date_local": "2026-06-29",
+      "kickoff_local": "19:00 UTC-6",
+      "stage": "Round of 32",
+      "home": "Netherlands",
+      "home_code": "NED",
+      "away": "Morocco",
+      "away_code": "MAR",
+      "score_90": [
+        1,
+        1
+      ],
+      "score_after_extra_time": [
+        1,
+        1
+      ],
+      "penalties": [
+        2,
+        3
+      ],
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-06-29:BRA:JPN",
+      "fifa_match_number": 76,
+      "date_local": "2026-06-29",
+      "kickoff_local": "12:00 UTC-5",
+      "stage": "Round of 32",
+      "home": "Brazil",
+      "home_code": "BRA",
+      "away": "Japan",
+      "away_code": "JPN",
+      "score_90": [
+        2,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-06-30:FRA:SWE",
+      "fifa_match_number": 77,
+      "date_local": "2026-06-30",
+      "kickoff_local": "17:00 UTC-4",
+      "stage": "Round of 32",
+      "home": "France",
+      "home_code": "FRA",
+      "away": "Sweden",
+      "away_code": "SWE",
+      "score_90": [
+        3,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-06-30:CIV:NOR",
+      "fifa_match_number": 78,
+      "date_local": "2026-06-30",
+      "kickoff_local": "12:00 UTC-5",
+      "stage": "Round of 32",
+      "home": "Côte d'Ivoire",
+      "home_code": "CIV",
+      "away": "Norway",
+      "away_code": "NOR",
+      "score_90": [
+        1,
+        2
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-06-30:MEX:ECU",
+      "fifa_match_number": 79,
+      "date_local": "2026-06-30",
+      "kickoff_local": "19:00 UTC-6",
+      "stage": "Round of 32",
+      "home": "Mexico",
+      "home_code": "MEX",
+      "away": "Ecuador",
+      "away_code": "ECU",
+      "score_90": [
+        2,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-01:ENG:COD",
+      "fifa_match_number": 80,
+      "date_local": "2026-07-01",
+      "kickoff_local": "12:00 UTC-4",
+      "stage": "Round of 32",
+      "home": "England",
+      "home_code": "ENG",
+      "away": "Congo DR",
+      "away_code": "COD",
+      "score_90": [
+        2,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-01:USA:BIH",
+      "fifa_match_number": 81,
+      "date_local": "2026-07-01",
+      "kickoff_local": "17:00 UTC-7",
+      "stage": "Round of 32",
+      "home": "USA",
+      "home_code": "USA",
+      "away": "Bosnia and Herzegovina",
+      "away_code": "BIH",
+      "score_90": [
+        2,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-01:BEL:SEN",
+      "fifa_match_number": 82,
+      "date_local": "2026-07-01",
+      "kickoff_local": "13:00 UTC-7",
+      "stage": "Round of 32",
+      "home": "Belgium",
+      "home_code": "BEL",
+      "away": "Senegal",
+      "away_code": "SEN",
+      "score_90": [
+        2,
+        2
+      ],
+      "score_after_extra_time": [
+        3,
+        2
+      ],
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-02:POR:CRO",
+      "fifa_match_number": 83,
+      "date_local": "2026-07-02",
+      "kickoff_local": "19:00 UTC-4",
+      "stage": "Round of 32",
+      "home": "Portugal",
+      "home_code": "POR",
+      "away": "Croatia",
+      "away_code": "CRO",
+      "score_90": [
+        2,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-02:ESP:AUT",
+      "fifa_match_number": 84,
+      "date_local": "2026-07-02",
+      "kickoff_local": "12:00 UTC-7",
+      "stage": "Round of 32",
+      "home": "Spain",
+      "home_code": "ESP",
+      "away": "Austria",
+      "away_code": "AUT",
+      "score_90": [
+        3,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-02:SUI:ALG",
+      "fifa_match_number": 85,
+      "date_local": "2026-07-02",
+      "kickoff_local": "20:00 UTC-7",
+      "stage": "Round of 32",
+      "home": "Switzerland",
+      "home_code": "SUI",
+      "away": "Algeria",
+      "away_code": "ALG",
+      "score_90": [
+        2,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-03:ARG:CPV",
+      "fifa_match_number": 86,
+      "date_local": "2026-07-03",
+      "kickoff_local": "18:00 UTC-4",
+      "stage": "Round of 32",
+      "home": "Argentina",
+      "home_code": "ARG",
+      "away": "Cabo Verde",
+      "away_code": "CPV",
+      "score_90": [
+        1,
+        1
+      ],
+      "score_after_extra_time": [
+        3,
+        2
+      ],
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-03:COL:GHA",
+      "fifa_match_number": 87,
+      "date_local": "2026-07-03",
+      "kickoff_local": "20:30 UTC-5",
+      "stage": "Round of 32",
+      "home": "Colombia",
+      "home_code": "COL",
+      "away": "Ghana",
+      "away_code": "GHA",
+      "score_90": [
+        1,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-03:AUS:EGY",
+      "fifa_match_number": 88,
+      "date_local": "2026-07-03",
+      "kickoff_local": "13:00 UTC-5",
+      "stage": "Round of 32",
+      "home": "Australia",
+      "home_code": "AUS",
+      "away": "Egypt",
+      "away_code": "EGY",
+      "score_90": [
+        1,
+        1
+      ],
+      "score_after_extra_time": [
+        1,
+        1
+      ],
+      "penalties": [
+        2,
+        4
+      ],
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-04:PAR:FRA",
+      "fifa_match_number": 89,
+      "date_local": "2026-07-04",
+      "kickoff_local": "17:00 UTC-4",
+      "stage": "Round of 16",
+      "home": "Paraguay",
+      "home_code": "PAR",
+      "away": "France",
+      "away_code": "FRA",
+      "score_90": [
+        0,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-04:CAN:MAR",
+      "fifa_match_number": 90,
+      "date_local": "2026-07-04",
+      "kickoff_local": "12:00 UTC-5",
+      "stage": "Round of 16",
+      "home": "Canada",
+      "home_code": "CAN",
+      "away": "Morocco",
+      "away_code": "MAR",
+      "score_90": [
+        0,
+        3
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-05:BRA:NOR",
+      "fifa_match_number": 91,
+      "date_local": "2026-07-05",
+      "kickoff_local": "16:00 UTC-4",
+      "stage": "Round of 16",
+      "home": "Brazil",
+      "home_code": "BRA",
+      "away": "Norway",
+      "away_code": "NOR",
+      "score_90": [
+        1,
+        2
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-05:MEX:ENG",
+      "fifa_match_number": 92,
+      "date_local": "2026-07-05",
+      "kickoff_local": "18:00 UTC-6",
+      "stage": "Round of 16",
+      "home": "Mexico",
+      "home_code": "MEX",
+      "away": "England",
+      "away_code": "ENG",
+      "score_90": [
+        2,
+        3
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-06:POR:ESP",
+      "fifa_match_number": 93,
+      "date_local": "2026-07-06",
+      "kickoff_local": "14:00 UTC-5",
+      "stage": "Round of 16",
+      "home": "Portugal",
+      "home_code": "POR",
+      "away": "Spain",
+      "away_code": "ESP",
+      "score_90": [
+        0,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-06:USA:BEL",
+      "fifa_match_number": 94,
+      "date_local": "2026-07-06",
+      "kickoff_local": "17:00 UTC-7",
+      "stage": "Round of 16",
+      "home": "USA",
+      "home_code": "USA",
+      "away": "Belgium",
+      "away_code": "BEL",
+      "score_90": [
+        1,
+        4
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-07:ARG:EGY",
+      "fifa_match_number": 95,
+      "date_local": "2026-07-07",
+      "kickoff_local": "12:00 UTC-4",
+      "stage": "Round of 16",
+      "home": "Argentina",
+      "home_code": "ARG",
+      "away": "Egypt",
+      "away_code": "EGY",
+      "score_90": [
+        3,
+        2
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-07:SUI:COL",
+      "fifa_match_number": 96,
+      "date_local": "2026-07-07",
+      "kickoff_local": "13:00 UTC-7",
+      "stage": "Round of 16",
+      "home": "Switzerland",
+      "home_code": "SUI",
+      "away": "Colombia",
+      "away_code": "COL",
+      "score_90": [
+        0,
+        0
+      ],
+      "score_after_extra_time": [
+        0,
+        0
+      ],
+      "penalties": [
+        4,
+        3
+      ],
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-09:FRA:MAR",
+      "fifa_match_number": 97,
+      "date_local": "2026-07-09",
+      "kickoff_local": "16:00 UTC-4",
+      "stage": "Quarter-final",
+      "home": "France",
+      "home_code": "FRA",
+      "away": "Morocco",
+      "away_code": "MAR",
+      "score_90": [
+        2,
+        0
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-10:ESP:BEL",
+      "fifa_match_number": 98,
+      "date_local": "2026-07-10",
+      "kickoff_local": "12:00 UTC-7",
+      "stage": "Quarter-final",
+      "home": "Spain",
+      "home_code": "ESP",
+      "away": "Belgium",
+      "away_code": "BEL",
+      "score_90": [
+        2,
+        1
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-11:NOR:ENG",
+      "fifa_match_number": 99,
+      "date_local": "2026-07-11",
+      "kickoff_local": "17:00 UTC-4",
+      "stage": "Quarter-final",
+      "home": "Norway",
+      "home_code": "NOR",
+      "away": "England",
+      "away_code": "ENG",
+      "score_90": [
+        1,
+        1
+      ],
+      "score_after_extra_time": [
+        1,
+        2
+      ],
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-11:ARG:SUI",
+      "fifa_match_number": 100,
+      "date_local": "2026-07-11",
+      "kickoff_local": "20:00 UTC-5",
+      "stage": "Quarter-final",
+      "home": "Argentina",
+      "home_code": "ARG",
+      "away": "Switzerland",
+      "away_code": "SUI",
+      "score_90": [
+        1,
+        1
+      ],
+      "score_after_extra_time": [
+        3,
+        1
+      ],
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-14:FRA:ESP",
+      "fifa_match_number": 101,
+      "date_local": "2026-07-14",
+      "kickoff_local": "14:00 UTC-5",
+      "stage": "Semi-final",
+      "home": "France",
+      "home_code": "FRA",
+      "away": "Spain",
+      "away_code": "ESP",
+      "score_90": [
+        0,
+        2
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-15:ENG:ARG",
+      "fifa_match_number": 102,
+      "date_local": "2026-07-15",
+      "kickoff_local": "15:00 UTC-4",
+      "stage": "Semi-final",
+      "home": "England",
+      "home_code": "ENG",
+      "away": "Argentina",
+      "away_code": "ARG",
+      "score_90": [
+        1,
+        2
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-18:FRA:ENG",
+      "fifa_match_number": 103,
+      "date_local": "2026-07-18",
+      "kickoff_local": "17:00 UTC-4",
+      "stage": "Match for third place",
+      "home": "France",
+      "home_code": "FRA",
+      "away": "England",
+      "away_code": "ENG",
+      "score_90": [
+        4,
+        6
+      ],
+      "score_after_extra_time": null,
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    },
+    {
+      "match_id": "WC26:2026-07-19:ESP:ARG",
+      "fifa_match_number": 104,
+      "date_local": "2026-07-19",
+      "kickoff_local": "15:00 UTC-4",
+      "stage": "Final",
+      "home": "Spain",
+      "home_code": "ESP",
+      "away": "Argentina",
+      "away_code": "ARG",
+      "score_90": [
+        0,
+        0
+      ],
+      "score_after_extra_time": [
+        1,
+        0
+      ],
+      "penalties": null,
+      "official_report_hub": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php"
+    }
+  ]
+}

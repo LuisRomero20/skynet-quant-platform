@@ -1,0 +1,3161 @@
+[
+  {
+    "date": "2026-07-19",
+    "match_id": "WC26:2026-07-19:ESP:ARG",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Final",
+    "is_neutral": true,
+    "home": {
+      "code": "ESP",
+      "name": "Spain",
+      "flag": "🇪🇸",
+      "score": 0,
+      "elo_before": 2004.91,
+      "prob_win": 0.29112140009089216
+    },
+    "away": {
+      "code": "ARG",
+      "name": "Argentina",
+      "flag": "🇦🇷",
+      "score": 0,
+      "elo_before": 2029.52,
+      "prob_win": 0.3987888337034501
+    },
+    "prob_draw": 0.31008976620565776,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "AWAY",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": [
+      1,
+      0
+    ],
+    "penalties": null
+  },
+  {
+    "date": "2026-07-18",
+    "match_id": "WC26:2026-07-18:FRA:ENG",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Match for third place",
+    "is_neutral": true,
+    "home": {
+      "code": "FRA",
+      "name": "France",
+      "flag": "🇫🇷",
+      "score": 4,
+      "elo_before": 1954.21,
+      "prob_win": 0.40565821501338184
+    },
+    "away": {
+      "code": "ENG",
+      "name": "England",
+      "flag": "🏴",
+      "score": 6,
+      "elo_before": 1901.36,
+      "prob_win": 0.3014447384546322
+    },
+    "prob_draw": 0.2928970465319859,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-07-15",
+    "match_id": "WC26:2026-07-15:ENG:ARG",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Semi-final",
+    "is_neutral": true,
+    "home": {
+      "code": "ENG",
+      "name": "England",
+      "flag": "🏴",
+      "score": 1,
+      "elo_before": 1901.36,
+      "prob_win": 0.17751833681427348
+    },
+    "away": {
+      "code": "ARG",
+      "name": "Argentina",
+      "flag": "🇦🇷",
+      "score": 2,
+      "elo_before": 2029.52,
+      "prob_win": 0.517380190425651
+    },
+    "prob_draw": 0.3051014727600756,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-07-14",
+    "match_id": "WC26:2026-07-14:FRA:ESP",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Semi-final",
+    "is_neutral": true,
+    "home": {
+      "code": "FRA",
+      "name": "France",
+      "flag": "🇫🇷",
+      "score": 0,
+      "elo_before": 1954.21,
+      "prob_win": 0.27382793457275467
+    },
+    "away": {
+      "code": "ESP",
+      "name": "Spain",
+      "flag": "🇪🇸",
+      "score": 2,
+      "elo_before": 2004.91,
+      "prob_win": 0.4490441399911689
+    },
+    "prob_draw": 0.2771279254360764,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-07-11",
+    "match_id": "WC26:2026-07-11:ARG:SUI",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Quarter-final",
+    "is_neutral": true,
+    "home": {
+      "code": "ARG",
+      "name": "Argentina",
+      "flag": "🇦🇷",
+      "score": 1,
+      "elo_before": 2029.52,
+      "prob_win": 0.7151141335144889
+    },
+    "away": {
+      "code": "SUI",
+      "name": "Switzerland",
+      "flag": "🇨🇭",
+      "score": 1,
+      "elo_before": 1814.47,
+      "prob_win": 0.08869234944649881
+    },
+    "prob_draw": 0.1961935170390123,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": [
+      3,
+      1
+    ],
+    "penalties": null
+  },
+  {
+    "date": "2026-07-11",
+    "match_id": "WC26:2026-07-11:NOR:ENG",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Quarter-final",
+    "is_neutral": true,
+    "home": {
+      "code": "NOR",
+      "name": "Norway",
+      "flag": "🇳🇴",
+      "score": 1,
+      "elo_before": 1781.4,
+      "prob_win": 0.1811361989691118
+    },
+    "away": {
+      "code": "ENG",
+      "name": "England",
+      "flag": "🏴",
+      "score": 1,
+      "elo_before": 1901.36,
+      "prob_win": 0.5322395643768759
+    },
+    "prob_draw": 0.2866242366540123,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "AWAY",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": [
+      1,
+      2
+    ],
+    "penalties": null
+  },
+  {
+    "date": "2026-07-10",
+    "match_id": "WC26:2026-07-10:ESP:BEL",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Quarter-final",
+    "is_neutral": true,
+    "home": {
+      "code": "ESP",
+      "name": "Spain",
+      "flag": "🇪🇸",
+      "score": 2,
+      "elo_before": 2004.91,
+      "prob_win": 0.5643265933708015
+    },
+    "away": {
+      "code": "BEL",
+      "name": "Belgium",
+      "flag": "🇧🇪",
+      "score": 1,
+      "elo_before": 1862.82,
+      "prob_win": 0.18102250437431602
+    },
+    "prob_draw": 0.2546509022548824,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-07-09",
+    "match_id": "WC26:2026-07-09:FRA:MAR",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Quarter-final",
+    "is_neutral": true,
+    "home": {
+      "code": "FRA",
+      "name": "France",
+      "flag": "🇫🇷",
+      "score": 2,
+      "elo_before": 1954.21,
+      "prob_win": 0.48589653994951637
+    },
+    "away": {
+      "code": "MAR",
+      "name": "Morocco",
+      "flag": "🇲🇦",
+      "score": 0,
+      "elo_before": 1857.4,
+      "prob_win": 0.24731641809996882
+    },
+    "prob_draw": 0.2667870419505148,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-07-07",
+    "match_id": "WC26:2026-07-07:SUI:COL",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 16",
+    "is_neutral": true,
+    "home": {
+      "code": "SUI",
+      "name": "Switzerland",
+      "flag": "🇨🇭",
+      "score": 0,
+      "elo_before": 1814.47,
+      "prob_win": 0.21835555333495216
+    },
+    "away": {
+      "code": "COL",
+      "name": "Colombia",
+      "flag": "🇨🇴",
+      "score": 0,
+      "elo_before": 1918.24,
+      "prob_win": 0.5256257369273951
+    },
+    "prob_draw": 0.2560187097376527,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "AWAY",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": [
+      0,
+      0
+    ],
+    "penalties": [
+      4,
+      3
+    ]
+  },
+  {
+    "date": "2026-07-07",
+    "match_id": "WC26:2026-07-07:ARG:EGY",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 16",
+    "is_neutral": true,
+    "home": {
+      "code": "ARG",
+      "name": "Argentina",
+      "flag": "🇦🇷",
+      "score": 3,
+      "elo_before": 2029.52,
+      "prob_win": 0.7492438358948332
+    },
+    "away": {
+      "code": "EGY",
+      "name": "Egypt",
+      "flag": "🇪🇬",
+      "score": 2,
+      "elo_before": 1736.08,
+      "prob_win": 0.05901758216972802
+    },
+    "prob_draw": 0.19173858193543863,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-07-06",
+    "match_id": "WC26:2026-07-06:USA:BEL",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 16",
+    "is_neutral": true,
+    "home": {
+      "code": "USA",
+      "name": "USA",
+      "flag": "🇺🇸",
+      "score": 1,
+      "elo_before": 1740.24,
+      "prob_win": 0.14808876760203932
+    },
+    "away": {
+      "code": "BEL",
+      "name": "Belgium",
+      "flag": "🇧🇪",
+      "score": 4,
+      "elo_before": 1862.82,
+      "prob_win": 0.6520135160347574
+    },
+    "prob_draw": 0.19989771636320333,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-07-06",
+    "match_id": "WC26:2026-07-06:POR:ESP",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 16",
+    "is_neutral": true,
+    "home": {
+      "code": "POR",
+      "name": "Portugal",
+      "flag": "🇵🇹",
+      "score": 0,
+      "elo_before": 1919.69,
+      "prob_win": 0.24342609351411934
+    },
+    "away": {
+      "code": "ESP",
+      "name": "Spain",
+      "flag": "🇪🇸",
+      "score": 1,
+      "elo_before": 2004.91,
+      "prob_win": 0.47444560871121755
+    },
+    "prob_draw": 0.28212829777466314,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-07-05",
+    "match_id": "WC26:2026-07-05:MEX:ENG",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 16",
+    "is_neutral": true,
+    "home": {
+      "code": "MEX",
+      "name": "Mexico",
+      "flag": "🇲🇽",
+      "score": 2,
+      "elo_before": 1844.18,
+      "prob_win": 0.2684675498880688
+    },
+    "away": {
+      "code": "ENG",
+      "name": "England",
+      "flag": "🏴",
+      "score": 3,
+      "elo_before": 1901.36,
+      "prob_win": 0.4037610866855725
+    },
+    "prob_draw": 0.3277713634263588,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-07-05",
+    "match_id": "WC26:2026-07-05:BRA:NOR",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 16",
+    "is_neutral": true,
+    "home": {
+      "code": "BRA",
+      "name": "Brazil",
+      "flag": "🇧🇷",
+      "score": 1,
+      "elo_before": 1945.3,
+      "prob_win": 0.606989711137101
+    },
+    "away": {
+      "code": "NOR",
+      "name": "Norway",
+      "flag": "🇳🇴",
+      "score": 2,
+      "elo_before": 1781.4,
+      "prob_win": 0.16670118985538526
+    },
+    "prob_draw": 0.22630909900751375,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-07-04",
+    "match_id": "WC26:2026-07-04:CAN:MAR",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 16",
+    "is_neutral": true,
+    "home": {
+      "code": "CAN",
+      "name": "Canada",
+      "flag": "🇨🇦",
+      "score": 0,
+      "elo_before": 1779.44,
+      "prob_win": 0.2454066953059261
+    },
+    "away": {
+      "code": "MAR",
+      "name": "Morocco",
+      "flag": "🇲🇦",
+      "score": 3,
+      "elo_before": 1857.4,
+      "prob_win": 0.4483054894450531
+    },
+    "prob_draw": 0.3062878152490208,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-07-04",
+    "match_id": "WC26:2026-07-04:PAR:FRA",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 16",
+    "is_neutral": true,
+    "home": {
+      "code": "PAR",
+      "name": "Paraguay",
+      "flag": "🇵🇾",
+      "score": 0,
+      "elo_before": 1776.74,
+      "prob_win": 0.14883448060253643
+    },
+    "away": {
+      "code": "FRA",
+      "name": "France",
+      "flag": "🇫🇷",
+      "score": 1,
+      "elo_before": 1954.21,
+      "prob_win": 0.6110364516291438
+    },
+    "prob_draw": 0.24012906776831977,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-07-03",
+    "match_id": "WC26:2026-07-03:AUS:EGY",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 32",
+    "is_neutral": true,
+    "home": {
+      "code": "AUS",
+      "name": "Australia",
+      "flag": "🇦🇺",
+      "score": 1,
+      "elo_before": 1775.49,
+      "prob_win": 0.3849229613693644
+    },
+    "away": {
+      "code": "EGY",
+      "name": "Egypt",
+      "flag": "🇪🇬",
+      "score": 1,
+      "elo_before": 1736.08,
+      "prob_win": 0.3045464010351296
+    },
+    "prob_draw": 0.31053063759550603,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": [
+      1,
+      1
+    ],
+    "penalties": [
+      2,
+      4
+    ]
+  },
+  {
+    "date": "2026-07-03",
+    "match_id": "WC26:2026-07-03:COL:GHA",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 32",
+    "is_neutral": true,
+    "home": {
+      "code": "COL",
+      "name": "Colombia",
+      "flag": "🇨🇴",
+      "score": 1,
+      "elo_before": 1918.24,
+      "prob_win": 0.8495345011930724
+    },
+    "away": {
+      "code": "GHA",
+      "name": "Ghana",
+      "flag": "🇬🇭",
+      "score": 0,
+      "elo_before": 1576.04,
+      "prob_win": 0.03601436960308841
+    },
+    "prob_draw": 0.11445112920383915,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-07-03",
+    "match_id": "WC26:2026-07-03:ARG:CPV",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 32",
+    "is_neutral": true,
+    "home": {
+      "code": "ARG",
+      "name": "Argentina",
+      "flag": "🇦🇷",
+      "score": 1,
+      "elo_before": 2029.52,
+      "prob_win": 0.88990913228514
+    },
+    "away": {
+      "code": "CPV",
+      "name": "Cabo Verde",
+      "flag": "🇨🇻",
+      "score": 1,
+      "elo_before": 1611.05,
+      "prob_win": 0.01814575673756608
+    },
+    "prob_draw": 0.09194511097729394,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": [
+      3,
+      2
+    ],
+    "penalties": null
+  },
+  {
+    "date": "2026-07-02",
+    "match_id": "WC26:2026-07-02:SUI:ALG",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 32",
+    "is_neutral": true,
+    "home": {
+      "code": "SUI",
+      "name": "Switzerland",
+      "flag": "🇨🇭",
+      "score": 2,
+      "elo_before": 1814.47,
+      "prob_win": 0.3278577804864767
+    },
+    "away": {
+      "code": "ALG",
+      "name": "Algeria",
+      "flag": "🇩🇿",
+      "score": 0,
+      "elo_before": 1809.21,
+      "prob_win": 0.3816924128127789
+    },
+    "prob_draw": 0.29044980670074444,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "AWAY",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-07-02",
+    "match_id": "WC26:2026-07-02:ESP:AUT",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 32",
+    "is_neutral": true,
+    "home": {
+      "code": "ESP",
+      "name": "Spain",
+      "flag": "🇪🇸",
+      "score": 3,
+      "elo_before": 2004.91,
+      "prob_win": 0.6488214390499806
+    },
+    "away": {
+      "code": "AUT",
+      "name": "Austria",
+      "flag": "🇦🇹",
+      "score": 0,
+      "elo_before": 1791.55,
+      "prob_win": 0.11299793244087693
+    },
+    "prob_draw": 0.2381806285091425,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-07-02",
+    "match_id": "WC26:2026-07-02:POR:CRO",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 32",
+    "is_neutral": true,
+    "home": {
+      "code": "POR",
+      "name": "Portugal",
+      "flag": "🇵🇹",
+      "score": 2,
+      "elo_before": 1919.69,
+      "prob_win": 0.5206454305329711
+    },
+    "away": {
+      "code": "CRO",
+      "name": "Croatia",
+      "flag": "🇭🇷",
+      "score": 1,
+      "elo_before": 1856.45,
+      "prob_win": 0.2330666029443422
+    },
+    "prob_draw": 0.2462879665226868,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-07-01",
+    "match_id": "WC26:2026-07-01:BEL:SEN",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 32",
+    "is_neutral": true,
+    "home": {
+      "code": "BEL",
+      "name": "Belgium",
+      "flag": "🇧🇪",
+      "score": 2,
+      "elo_before": 1862.82,
+      "prob_win": 0.4833672015565213
+    },
+    "away": {
+      "code": "SEN",
+      "name": "Senegal",
+      "flag": "🇸🇳",
+      "score": 2,
+      "elo_before": 1808.34,
+      "prob_win": 0.26433951961003244
+    },
+    "prob_draw": 0.25229327883344627,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": [
+      3,
+      2
+    ],
+    "penalties": null
+  },
+  {
+    "date": "2026-07-01",
+    "match_id": "WC26:2026-07-01:USA:BIH",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 32",
+    "is_neutral": true,
+    "home": {
+      "code": "USA",
+      "name": "USA",
+      "flag": "🇺🇸",
+      "score": 2,
+      "elo_before": 1740.24,
+      "prob_win": 0.5301073779292906
+    },
+    "away": {
+      "code": "BIH",
+      "name": "Bosnia and Herzegovina",
+      "flag": "🇧🇦",
+      "score": 0,
+      "elo_before": 1603.14,
+      "prob_win": 0.23091692857118867
+    },
+    "prob_draw": 0.2389756934995207,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-07-01",
+    "match_id": "WC26:2026-07-01:ENG:COD",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 32",
+    "is_neutral": true,
+    "home": {
+      "code": "ENG",
+      "name": "England",
+      "flag": "🏴",
+      "score": 2,
+      "elo_before": 1901.36,
+      "prob_win": 0.6995095515000916
+    },
+    "away": {
+      "code": "COD",
+      "name": "Congo DR",
+      "flag": "🇨🇩",
+      "score": 1,
+      "elo_before": 1654.94,
+      "prob_win": 0.07622033380280911
+    },
+    "prob_draw": 0.22427011469709926,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-30",
+    "match_id": "WC26:2026-06-30:MEX:ECU",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 32",
+    "is_neutral": true,
+    "home": {
+      "code": "MEX",
+      "name": "Mexico",
+      "flag": "🇲🇽",
+      "score": 2,
+      "elo_before": 1844.18,
+      "prob_win": 0.316671126462441
+    },
+    "away": {
+      "code": "ECU",
+      "name": "Ecuador",
+      "flag": "🇪🇨",
+      "score": 0,
+      "elo_before": 1872.69,
+      "prob_win": 0.36243925883535644
+    },
+    "prob_draw": 0.3208896147022026,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "AWAY",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-30",
+    "match_id": "WC26:2026-06-30:CIV:NOR",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 32",
+    "is_neutral": true,
+    "home": {
+      "code": "CIV",
+      "name": "Côte d'Ivoire",
+      "flag": "🇨🇮",
+      "score": 1,
+      "elo_before": 1744.39,
+      "prob_win": 0.3138869404543827
+    },
+    "away": {
+      "code": "NOR",
+      "name": "Norway",
+      "flag": "🇳🇴",
+      "score": 2,
+      "elo_before": 1781.4,
+      "prob_win": 0.3991054771879461
+    },
+    "prob_draw": 0.28700758235767115,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-30",
+    "match_id": "WC26:2026-06-30:FRA:SWE",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 32",
+    "is_neutral": true,
+    "home": {
+      "code": "FRA",
+      "name": "France",
+      "flag": "🇫🇷",
+      "score": 3,
+      "elo_before": 1954.21,
+      "prob_win": 0.7466733112462045
+    },
+    "away": {
+      "code": "SWE",
+      "name": "Sweden",
+      "flag": "🇸🇪",
+      "score": 0,
+      "elo_before": 1716.03,
+      "prob_win": 0.08762806104258496
+    },
+    "prob_draw": 0.1656986277112104,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-29",
+    "match_id": "WC26:2026-06-29:BRA:JPN",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 32",
+    "is_neutral": true,
+    "home": {
+      "code": "BRA",
+      "name": "Brazil",
+      "flag": "🇧🇷",
+      "score": 2,
+      "elo_before": 1945.3,
+      "prob_win": 0.4177128421025334
+    },
+    "away": {
+      "code": "JPN",
+      "name": "Japan",
+      "flag": "🇯🇵",
+      "score": 1,
+      "elo_before": 1866.31,
+      "prob_win": 0.28981277426176416
+    },
+    "prob_draw": 0.2924743836357025,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-29",
+    "match_id": "WC26:2026-06-29:NED:MAR",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 32",
+    "is_neutral": true,
+    "home": {
+      "code": "NED",
+      "name": "Netherlands",
+      "flag": "🇳🇱",
+      "score": 1,
+      "elo_before": 1876.61,
+      "prob_win": 0.3755934362562705
+    },
+    "away": {
+      "code": "MAR",
+      "name": "Morocco",
+      "flag": "🇲🇦",
+      "score": 1,
+      "elo_before": 1857.4,
+      "prob_win": 0.3243396305377033
+    },
+    "prob_draw": 0.3000669332060261,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": [
+      1,
+      1
+    ],
+    "penalties": [
+      2,
+      3
+    ]
+  },
+  {
+    "date": "2026-06-29",
+    "match_id": "WC26:2026-06-29:GER:PAR",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 32",
+    "is_neutral": true,
+    "home": {
+      "code": "GER",
+      "name": "Germany",
+      "flag": "🇩🇪",
+      "score": 1,
+      "elo_before": 1891.61,
+      "prob_win": 0.5441204370380102
+    },
+    "away": {
+      "code": "PAR",
+      "name": "Paraguay",
+      "flag": "🇵🇾",
+      "score": 1,
+      "elo_before": 1776.74,
+      "prob_win": 0.21416043039075106
+    },
+    "prob_draw": 0.24171913257123873,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": [
+      1,
+      1
+    ],
+    "penalties": [
+      3,
+      4
+    ]
+  },
+  {
+    "date": "2026-06-28",
+    "match_id": "WC26:2026-06-28:RSA:CAN",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Round of 32",
+    "is_neutral": true,
+    "home": {
+      "code": "RSA",
+      "name": "South Africa",
+      "flag": "🇿🇦",
+      "score": 0,
+      "elo_before": 1615.7,
+      "prob_win": 0.14728387659261374
+    },
+    "away": {
+      "code": "CAN",
+      "name": "Canada",
+      "flag": "🇨🇦",
+      "score": 1,
+      "elo_before": 1779.44,
+      "prob_win": 0.5718727985533504
+    },
+    "prob_draw": 0.2808433248540358,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub-knockout-stage.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-27",
+    "match_id": "WC26:2026-06-27:PAN:ENG",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group L",
+    "is_neutral": true,
+    "home": {
+      "code": "PAN",
+      "name": "Panama",
+      "flag": "🇵🇦",
+      "score": 0,
+      "elo_before": 1723.26,
+      "prob_win": 0.10645836348133075
+    },
+    "away": {
+      "code": "ENG",
+      "name": "England",
+      "flag": "🏴",
+      "score": 2,
+      "elo_before": 1901.36,
+      "prob_win": 0.6844730184844651
+    },
+    "prob_draw": 0.20906861803420423,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-27",
+    "match_id": "WC26:2026-06-27:JOR:ARG",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group J",
+    "is_neutral": true,
+    "home": {
+      "code": "JOR",
+      "name": "Jordan",
+      "flag": "🇯🇴",
+      "score": 1,
+      "elo_before": 1661.23,
+      "prob_win": 0.023491116393847405
+    },
+    "away": {
+      "code": "ARG",
+      "name": "Argentina",
+      "flag": "🇦🇷",
+      "score": 3,
+      "elo_before": 2029.52,
+      "prob_win": 0.8673979525677074
+    },
+    "prob_draw": 0.10911093103844523,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-27",
+    "match_id": "WC26:2026-06-27:CRO:GHA",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group L",
+    "is_neutral": true,
+    "home": {
+      "code": "CRO",
+      "name": "Croatia",
+      "flag": "🇭🇷",
+      "score": 2,
+      "elo_before": 1856.45,
+      "prob_win": 0.7949917074623963
+    },
+    "away": {
+      "code": "GHA",
+      "name": "Ghana",
+      "flag": "🇬🇭",
+      "score": 1,
+      "elo_before": 1576.04,
+      "prob_win": 0.06415570109705052
+    },
+    "prob_draw": 0.14085259144055326,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-27",
+    "match_id": "WC26:2026-06-27:COL:POR",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group K",
+    "is_neutral": true,
+    "home": {
+      "code": "COL",
+      "name": "Colombia",
+      "flag": "🇨🇴",
+      "score": 0,
+      "elo_before": 1918.24,
+      "prob_win": 0.3331090495843858
+    },
+    "away": {
+      "code": "POR",
+      "name": "Portugal",
+      "flag": "🇵🇹",
+      "score": 0,
+      "elo_before": 1919.69,
+      "prob_win": 0.3840893777855623
+    },
+    "prob_draw": 0.28280157263005196,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "AWAY",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-27",
+    "match_id": "WC26:2026-06-27:COD:UZB",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group K",
+    "is_neutral": true,
+    "home": {
+      "code": "COD",
+      "name": "Congo DR",
+      "flag": "🇨🇩",
+      "score": 3,
+      "elo_before": 1654.94,
+      "prob_win": 0.30246180330395744
+    },
+    "away": {
+      "code": "UZB",
+      "name": "Uzbekistan",
+      "flag": "🇺🇿",
+      "score": 1,
+      "elo_before": 1719.61,
+      "prob_win": 0.3876139757696972
+    },
+    "prob_draw": 0.30992422092634525,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "AWAY",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-27",
+    "match_id": "WC26:2026-06-27:ALG:AUT",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group J",
+    "is_neutral": true,
+    "home": {
+      "code": "ALG",
+      "name": "Algeria",
+      "flag": "🇩🇿",
+      "score": 3,
+      "elo_before": 1809.21,
+      "prob_win": 0.37279521981632346
+    },
+    "away": {
+      "code": "AUT",
+      "name": "Austria",
+      "flag": "🇦🇹",
+      "score": 3,
+      "elo_before": 1791.55,
+      "prob_win": 0.3127062129660866
+    },
+    "prob_draw": 0.3144985672175899,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-26",
+    "match_id": "WC26:2026-06-26:URU:ESP",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group H",
+    "is_neutral": true,
+    "home": {
+      "code": "URU",
+      "name": "Uruguay",
+      "flag": "🇺🇾",
+      "score": 0,
+      "elo_before": 1851.65,
+      "prob_win": 0.15422090845660372
+    },
+    "away": {
+      "code": "ESP",
+      "name": "Spain",
+      "flag": "🇪🇸",
+      "score": 1,
+      "elo_before": 2004.91,
+      "prob_win": 0.5840169149402358
+    },
+    "prob_draw": 0.26176217660316065,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-26",
+    "match_id": "WC26:2026-06-26:SEN:IRQ",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group I",
+    "is_neutral": true,
+    "home": {
+      "code": "SEN",
+      "name": "Senegal",
+      "flag": "🇸🇳",
+      "score": 5,
+      "elo_before": 1808.34,
+      "prob_win": 0.5446714194922934
+    },
+    "away": {
+      "code": "IRQ",
+      "name": "Iraq",
+      "flag": "🇮🇶",
+      "score": 0,
+      "elo_before": 1684.44,
+      "prob_win": 0.192773259192619
+    },
+    "prob_draw": 0.26255532131508763,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-26",
+    "match_id": "WC26:2026-06-26:NZL:BEL",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group G",
+    "is_neutral": true,
+    "home": {
+      "code": "NZL",
+      "name": "New Zealand",
+      "flag": "🇳🇿",
+      "score": 1,
+      "elo_before": 1617.65,
+      "prob_win": 0.07145660887951641
+    },
+    "away": {
+      "code": "BEL",
+      "name": "Belgium",
+      "flag": "🇧🇪",
+      "score": 5,
+      "elo_before": 1862.82,
+      "prob_win": 0.7512874501050266
+    },
+    "prob_draw": 0.17725594101545697,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-26",
+    "match_id": "WC26:2026-06-26:NOR:FRA",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group I",
+    "is_neutral": true,
+    "home": {
+      "code": "NOR",
+      "name": "Norway",
+      "flag": "🇳🇴",
+      "score": 1,
+      "elo_before": 1781.4,
+      "prob_win": 0.1531563344457575
+    },
+    "away": {
+      "code": "FRA",
+      "name": "France",
+      "flag": "🇫🇷",
+      "score": 4,
+      "elo_before": 1954.21,
+      "prob_win": 0.604697215943289
+    },
+    "prob_draw": 0.24214644961095355,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-26",
+    "match_id": "WC26:2026-06-26:EGY:IRN",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group G",
+    "is_neutral": true,
+    "home": {
+      "code": "EGY",
+      "name": "Egypt",
+      "flag": "🇪🇬",
+      "score": 1,
+      "elo_before": 1736.08,
+      "prob_win": 0.2523661533693789
+    },
+    "away": {
+      "code": "IRN",
+      "name": "IR Iran",
+      "flag": "🇮🇷",
+      "score": 1,
+      "elo_before": 1812.87,
+      "prob_win": 0.4264774066689559
+    },
+    "prob_draw": 0.3211564399616652,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "AWAY",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-26",
+    "match_id": "WC26:2026-06-26:CPV:KSA",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group H",
+    "is_neutral": true,
+    "home": {
+      "code": "CPV",
+      "name": "Cabo Verde",
+      "flag": "🇨🇻",
+      "score": 0,
+      "elo_before": 1611.05,
+      "prob_win": 0.33370401482204637
+    },
+    "away": {
+      "code": "KSA",
+      "name": "Saudi Arabia",
+      "flag": "🇸🇦",
+      "score": 0,
+      "elo_before": 1637.66,
+      "prob_win": 0.4045236640914431
+    },
+    "prob_draw": 0.2617723210865105,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "AWAY",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-25",
+    "match_id": "WC26:2026-06-25:TUR:USA",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group D",
+    "is_neutral": true,
+    "home": {
+      "code": "TUR",
+      "name": "Türkiye",
+      "flag": "🇹🇷",
+      "score": 3,
+      "elo_before": 1819.93,
+      "prob_win": 0.5805967608911552
+    },
+    "away": {
+      "code": "USA",
+      "name": "USA",
+      "flag": "🇺🇸",
+      "score": 2,
+      "elo_before": 1740.24,
+      "prob_win": 0.19306094977058988
+    },
+    "prob_draw": 0.2263422893382549,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-25",
+    "match_id": "WC26:2026-06-25:TUN:NED",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group F",
+    "is_neutral": true,
+    "home": {
+      "code": "TUN",
+      "name": "Tunisia",
+      "flag": "🇹🇳",
+      "score": 1,
+      "elo_before": 1685.17,
+      "prob_win": 0.12245349545465369
+    },
+    "away": {
+      "code": "NED",
+      "name": "Netherlands",
+      "flag": "🇳🇱",
+      "score": 3,
+      "elo_before": 1876.61,
+      "prob_win": 0.6274774599337347
+    },
+    "prob_draw": 0.25006904461161167,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-25",
+    "match_id": "WC26:2026-06-25:PAR:AUS",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group D",
+    "is_neutral": true,
+    "home": {
+      "code": "PAR",
+      "name": "Paraguay",
+      "flag": "🇵🇾",
+      "score": 0,
+      "elo_before": 1776.74,
+      "prob_win": 0.37698603159372934
+    },
+    "away": {
+      "code": "AUS",
+      "name": "Australia",
+      "flag": "🇦🇺",
+      "score": 0,
+      "elo_before": 1775.49,
+      "prob_win": 0.3360415897950001
+    },
+    "prob_draw": 0.2869723786112705,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-25",
+    "match_id": "WC26:2026-06-25:JPN:SWE",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group F",
+    "is_neutral": true,
+    "home": {
+      "code": "JPN",
+      "name": "Japan",
+      "flag": "🇯🇵",
+      "score": 1,
+      "elo_before": 1866.31,
+      "prob_win": 0.6557661229013828
+    },
+    "away": {
+      "code": "SWE",
+      "name": "Sweden",
+      "flag": "🇸🇪",
+      "score": 1,
+      "elo_before": 1716.03,
+      "prob_win": 0.11654933170243169
+    },
+    "prob_draw": 0.22768454539618552,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-25",
+    "match_id": "WC26:2026-06-25:ECU:GER",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group E",
+    "is_neutral": true,
+    "home": {
+      "code": "ECU",
+      "name": "Ecuador",
+      "flag": "🇪🇨",
+      "score": 2,
+      "elo_before": 1872.69,
+      "prob_win": 0.34469274459261773
+    },
+    "away": {
+      "code": "GER",
+      "name": "Germany",
+      "flag": "🇩🇪",
+      "score": 1,
+      "elo_before": 1891.61,
+      "prob_win": 0.3681191645049137
+    },
+    "prob_draw": 0.2871880909024686,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "AWAY",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-25",
+    "match_id": "WC26:2026-06-25:CUW:CIV",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group E",
+    "is_neutral": true,
+    "home": {
+      "code": "CUW",
+      "name": "Curaçao",
+      "flag": "🇨🇼",
+      "score": 0,
+      "elo_before": 1511.33,
+      "prob_win": 0.07969945239736498
+    },
+    "away": {
+      "code": "CIV",
+      "name": "Côte d'Ivoire",
+      "flag": "🇨🇮",
+      "score": 2,
+      "elo_before": 1744.39,
+      "prob_win": 0.7387587871362372
+    },
+    "prob_draw": 0.18154176046639775,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-24",
+    "match_id": "WC26:2026-06-24:SUI:CAN",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group B",
+    "is_neutral": true,
+    "home": {
+      "code": "SUI",
+      "name": "Switzerland",
+      "flag": "🇨🇭",
+      "score": 2,
+      "elo_before": 1814.47,
+      "prob_win": 0.38423640322698716
+    },
+    "away": {
+      "code": "CAN",
+      "name": "Canada",
+      "flag": "🇨🇦",
+      "score": 1,
+      "elo_before": 1779.44,
+      "prob_win": 0.32406012836950615
+    },
+    "prob_draw": 0.29170346840350664,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-24",
+    "match_id": "WC26:2026-06-24:SCO:BRA",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group C",
+    "is_neutral": true,
+    "home": {
+      "code": "SCO",
+      "name": "Scotland",
+      "flag": "🏴",
+      "score": 0,
+      "elo_before": 1707.56,
+      "prob_win": 0.10360496699610572
+    },
+    "away": {
+      "code": "BRA",
+      "name": "Brazil",
+      "flag": "🇧🇷",
+      "score": 3,
+      "elo_before": 1945.3,
+      "prob_win": 0.6967820204059422
+    },
+    "prob_draw": 0.1996130125979521,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-24",
+    "match_id": "WC26:2026-06-24:RSA:KOR",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group A",
+    "is_neutral": true,
+    "home": {
+      "code": "RSA",
+      "name": "South Africa",
+      "flag": "🇿🇦",
+      "score": 1,
+      "elo_before": 1615.7,
+      "prob_win": 0.1472668022971058
+    },
+    "away": {
+      "code": "KOR",
+      "name": "Korea Republic",
+      "flag": "🇰🇷",
+      "score": 0,
+      "elo_before": 1792.55,
+      "prob_win": 0.5843441079425417
+    },
+    "prob_draw": 0.2683890897603525,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "AWAY",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-24",
+    "match_id": "WC26:2026-06-24:MAR:HAI",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group C",
+    "is_neutral": true,
+    "home": {
+      "code": "MAR",
+      "name": "Morocco",
+      "flag": "🇲🇦",
+      "score": 4,
+      "elo_before": 1857.4,
+      "prob_win": 0.7101995694076015
+    },
+    "away": {
+      "code": "HAI",
+      "name": "Haiti",
+      "flag": "🇭🇹",
+      "score": 2,
+      "elo_before": 1615.2,
+      "prob_win": 0.08683119722712583
+    },
+    "prob_draw": 0.20296923336527267,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-24",
+    "match_id": "WC26:2026-06-24:CZE:MEX",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group A",
+    "is_neutral": true,
+    "home": {
+      "code": "CZE",
+      "name": "Czechia",
+      "flag": "🇨🇿",
+      "score": 0,
+      "elo_before": 1727.81,
+      "prob_win": 0.1763619863817844
+    },
+    "away": {
+      "code": "MEX",
+      "name": "Mexico",
+      "flag": "🇲🇽",
+      "score": 3,
+      "elo_before": 1844.18,
+      "prob_win": 0.5726949692282856
+    },
+    "prob_draw": 0.25094304438993,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-24",
+    "match_id": "WC26:2026-06-24:BIH:QAT",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group B",
+    "is_neutral": true,
+    "home": {
+      "code": "BIH",
+      "name": "Bosnia and Herzegovina",
+      "flag": "🇧🇦",
+      "score": 3,
+      "elo_before": 1603.14,
+      "prob_win": 0.44891912635610337
+    },
+    "away": {
+      "code": "QAT",
+      "name": "Qatar",
+      "flag": "🇶🇦",
+      "score": 1,
+      "elo_before": 1558.05,
+      "prob_win": 0.24415744529283
+    },
+    "prob_draw": 0.3069234283510667,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-23",
+    "match_id": "WC26:2026-06-23:POR:UZB",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group K",
+    "is_neutral": true,
+    "home": {
+      "code": "POR",
+      "name": "Portugal",
+      "flag": "🇵🇹",
+      "score": 5,
+      "elo_before": 1919.69,
+      "prob_win": 0.691847127649898
+    },
+    "away": {
+      "code": "UZB",
+      "name": "Uzbekistan",
+      "flag": "🇺🇿",
+      "score": 0,
+      "elo_before": 1719.61,
+      "prob_win": 0.1061495628488397
+    },
+    "prob_draw": 0.20200330950126233,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-23",
+    "match_id": "WC26:2026-06-23:PAN:CRO",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group L",
+    "is_neutral": true,
+    "home": {
+      "code": "PAN",
+      "name": "Panama",
+      "flag": "🇵🇦",
+      "score": 0,
+      "elo_before": 1723.26,
+      "prob_win": 0.18579333736283565
+    },
+    "away": {
+      "code": "CRO",
+      "name": "Croatia",
+      "flag": "🇭🇷",
+      "score": 1,
+      "elo_before": 1856.45,
+      "prob_win": 0.605465242130795
+    },
+    "prob_draw": 0.20874142050636943,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-23",
+    "match_id": "WC26:2026-06-23:ENG:GHA",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group L",
+    "is_neutral": true,
+    "home": {
+      "code": "ENG",
+      "name": "England",
+      "flag": "🏴",
+      "score": 0,
+      "elo_before": 1901.36,
+      "prob_win": 0.8394926989370826
+    },
+    "away": {
+      "code": "GHA",
+      "name": "Ghana",
+      "flag": "🇬🇭",
+      "score": 0,
+      "elo_before": 1576.04,
+      "prob_win": 0.032980161909347716
+    },
+    "prob_draw": 0.1275271391535698,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-23",
+    "match_id": "WC26:2026-06-23:COL:COD",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group K",
+    "is_neutral": true,
+    "home": {
+      "code": "COL",
+      "name": "Colombia",
+      "flag": "🇨🇴",
+      "score": 1,
+      "elo_before": 1918.24,
+      "prob_win": 0.7133093723359042
+    },
+    "away": {
+      "code": "COD",
+      "name": "Congo DR",
+      "flag": "🇨🇩",
+      "score": 0,
+      "elo_before": 1654.94,
+      "prob_win": 0.0838714331409947
+    },
+    "prob_draw": 0.20281919452310124,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-22",
+    "match_id": "WC26:2026-06-22:NOR:SEN",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group I",
+    "is_neutral": true,
+    "home": {
+      "code": "NOR",
+      "name": "Norway",
+      "flag": "🇳🇴",
+      "score": 3,
+      "elo_before": 1781.4,
+      "prob_win": 0.34506602599977604
+    },
+    "away": {
+      "code": "SEN",
+      "name": "Senegal",
+      "flag": "🇸🇳",
+      "score": 2,
+      "elo_before": 1808.34,
+      "prob_win": 0.37279462146874415
+    },
+    "prob_draw": 0.2821393525314799,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "AWAY",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-22",
+    "match_id": "WC26:2026-06-22:JOR:ALG",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group J",
+    "is_neutral": true,
+    "home": {
+      "code": "JOR",
+      "name": "Jordan",
+      "flag": "🇯🇴",
+      "score": 1,
+      "elo_before": 1661.23,
+      "prob_win": 0.1216967741742471
+    },
+    "away": {
+      "code": "ALG",
+      "name": "Algeria",
+      "flag": "🇩🇿",
+      "score": 2,
+      "elo_before": 1809.21,
+      "prob_win": 0.6701341728944993
+    },
+    "prob_draw": 0.20816905293125368,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-22",
+    "match_id": "WC26:2026-06-22:FRA:IRQ",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group I",
+    "is_neutral": true,
+    "home": {
+      "code": "FRA",
+      "name": "France",
+      "flag": "🇫🇷",
+      "score": 3,
+      "elo_before": 1954.21,
+      "prob_win": 0.7414571340376243
+    },
+    "away": {
+      "code": "IRQ",
+      "name": "Iraq",
+      "flag": "🇮🇶",
+      "score": 0,
+      "elo_before": 1684.44,
+      "prob_win": 0.07695586911097976
+    },
+    "prob_draw": 0.18158699685139598,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-22",
+    "match_id": "WC26:2026-06-22:ARG:AUT",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group J",
+    "is_neutral": true,
+    "home": {
+      "code": "ARG",
+      "name": "Argentina",
+      "flag": "🇦🇷",
+      "score": 2,
+      "elo_before": 2029.52,
+      "prob_win": 0.690943653751058
+    },
+    "away": {
+      "code": "AUT",
+      "name": "Austria",
+      "flag": "🇦🇹",
+      "score": 0,
+      "elo_before": 1791.55,
+      "prob_win": 0.0886645001088297
+    },
+    "prob_draw": 0.22039184614011229,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-21",
+    "match_id": "WC26:2026-06-21:URU:CPV",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group H",
+    "is_neutral": true,
+    "home": {
+      "code": "URU",
+      "name": "Uruguay",
+      "flag": "🇺🇾",
+      "score": 2,
+      "elo_before": 1851.65,
+      "prob_win": 0.7407751218200833
+    },
+    "away": {
+      "code": "CPV",
+      "name": "Cabo Verde",
+      "flag": "🇨🇻",
+      "score": 2,
+      "elo_before": 1611.05,
+      "prob_win": 0.08182558146770273
+    },
+    "prob_draw": 0.17739929671221397,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-21",
+    "match_id": "WC26:2026-06-21:NZL:EGY",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group G",
+    "is_neutral": true,
+    "home": {
+      "code": "NZL",
+      "name": "New Zealand",
+      "flag": "🇳🇿",
+      "score": 1,
+      "elo_before": 1617.65,
+      "prob_win": 0.16331878233807753
+    },
+    "away": {
+      "code": "EGY",
+      "name": "Egypt",
+      "flag": "🇪🇬",
+      "score": 3,
+      "elo_before": 1736.08,
+      "prob_win": 0.572261086968335
+    },
+    "prob_draw": 0.26442013069358755,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-21",
+    "match_id": "WC26:2026-06-21:ESP:KSA",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group H",
+    "is_neutral": true,
+    "home": {
+      "code": "ESP",
+      "name": "Spain",
+      "flag": "🇪🇸",
+      "score": 4,
+      "elo_before": 2004.91,
+      "prob_win": 0.8490889578862217
+    },
+    "away": {
+      "code": "KSA",
+      "name": "Saudi Arabia",
+      "flag": "🇸🇦",
+      "score": 0,
+      "elo_before": 1637.66,
+      "prob_win": 0.0303485812883402
+    },
+    "prob_draw": 0.12056246082543816,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-21",
+    "match_id": "WC26:2026-06-21:BEL:IRN",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group G",
+    "is_neutral": true,
+    "home": {
+      "code": "BEL",
+      "name": "Belgium",
+      "flag": "🇧🇪",
+      "score": 0,
+      "elo_before": 1862.82,
+      "prob_win": 0.4286484832360927
+    },
+    "away": {
+      "code": "IRN",
+      "name": "IR Iran",
+      "flag": "🇮🇷",
+      "score": 0,
+      "elo_before": 1812.87,
+      "prob_win": 0.29720304013441434
+    },
+    "prob_draw": 0.27414847662949304,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-20",
+    "match_id": "WC26:2026-06-20:TUN:JPN",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group F",
+    "is_neutral": true,
+    "home": {
+      "code": "TUN",
+      "name": "Tunisia",
+      "flag": "🇹🇳",
+      "score": 0,
+      "elo_before": 1685.17,
+      "prob_win": 0.11132055397057841
+    },
+    "away": {
+      "code": "JPN",
+      "name": "Japan",
+      "flag": "🇯🇵",
+      "score": 4,
+      "elo_before": 1866.31,
+      "prob_win": 0.620584250014749
+    },
+    "prob_draw": 0.2680951960146725,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-20",
+    "match_id": "WC26:2026-06-20:NED:SWE",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group F",
+    "is_neutral": true,
+    "home": {
+      "code": "NED",
+      "name": "Netherlands",
+      "flag": "🇳🇱",
+      "score": 5,
+      "elo_before": 1876.61,
+      "prob_win": 0.6570275876991752
+    },
+    "away": {
+      "code": "SWE",
+      "name": "Sweden",
+      "flag": "🇸🇪",
+      "score": 1,
+      "elo_before": 1716.03,
+      "prob_win": 0.13081846871153205
+    },
+    "prob_draw": 0.21215394358929276,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-20",
+    "match_id": "WC26:2026-06-20:GER:CIV",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group E",
+    "is_neutral": true,
+    "home": {
+      "code": "GER",
+      "name": "Germany",
+      "flag": "🇩🇪",
+      "score": 2,
+      "elo_before": 1891.61,
+      "prob_win": 0.581781084531578
+    },
+    "away": {
+      "code": "CIV",
+      "name": "Côte d'Ivoire",
+      "flag": "🇨🇮",
+      "score": 1,
+      "elo_before": 1744.39,
+      "prob_win": 0.18561070390089415
+    },
+    "prob_draw": 0.2326082115675279,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-20",
+    "match_id": "WC26:2026-06-20:ECU:CUW",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group E",
+    "is_neutral": true,
+    "home": {
+      "code": "ECU",
+      "name": "Ecuador",
+      "flag": "🇪🇨",
+      "score": 0,
+      "elo_before": 1872.69,
+      "prob_win": 0.8647363084480795
+    },
+    "away": {
+      "code": "CUW",
+      "name": "Curaçao",
+      "flag": "🇨🇼",
+      "score": 0,
+      "elo_before": 1511.33,
+      "prob_win": 0.02727709262504774
+    },
+    "prob_draw": 0.10798659892687282,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-19",
+    "match_id": "WC26:2026-06-19:USA:AUS",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group D",
+    "is_neutral": true,
+    "home": {
+      "code": "USA",
+      "name": "USA",
+      "flag": "🇺🇸",
+      "score": 2,
+      "elo_before": 1740.24,
+      "prob_win": 0.2801552396080674
+    },
+    "away": {
+      "code": "AUS",
+      "name": "Australia",
+      "flag": "🇦🇺",
+      "score": 0,
+      "elo_before": 1775.49,
+      "prob_win": 0.4823026875617057
+    },
+    "prob_draw": 0.2375420728302269,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "AWAY",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-19",
+    "match_id": "WC26:2026-06-19:TUR:PAR",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group D",
+    "is_neutral": true,
+    "home": {
+      "code": "TUR",
+      "name": "Türkiye",
+      "flag": "🇹🇷",
+      "score": 0,
+      "elo_before": 1819.93,
+      "prob_win": 0.44086128491460447
+    },
+    "away": {
+      "code": "PAR",
+      "name": "Paraguay",
+      "flag": "🇵🇾",
+      "score": 1,
+      "elo_before": 1776.74,
+      "prob_win": 0.2679910356535318
+    },
+    "prob_draw": 0.29114767943186387,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-19",
+    "match_id": "WC26:2026-06-19:SCO:MAR",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group C",
+    "is_neutral": true,
+    "home": {
+      "code": "SCO",
+      "name": "Scotland",
+      "flag": "🏴",
+      "score": 0,
+      "elo_before": 1707.56,
+      "prob_win": 0.1549985077521319
+    },
+    "away": {
+      "code": "MAR",
+      "name": "Morocco",
+      "flag": "🇲🇦",
+      "score": 1,
+      "elo_before": 1857.4,
+      "prob_win": 0.5950295094730661
+    },
+    "prob_draw": 0.2499719827748021,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-19",
+    "match_id": "WC26:2026-06-19:BRA:HAI",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group C",
+    "is_neutral": true,
+    "home": {
+      "code": "BRA",
+      "name": "Brazil",
+      "flag": "🇧🇷",
+      "score": 3,
+      "elo_before": 1945.3,
+      "prob_win": 0.792224498062237
+    },
+    "away": {
+      "code": "HAI",
+      "name": "Haiti",
+      "flag": "🇭🇹",
+      "score": 0,
+      "elo_before": 1615.2,
+      "prob_win": 0.05610856008590127
+    },
+    "prob_draw": 0.15166694185186155,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-18",
+    "match_id": "WC26:2026-06-18:SUI:BIH",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group B",
+    "is_neutral": true,
+    "home": {
+      "code": "SUI",
+      "name": "Switzerland",
+      "flag": "🇨🇭",
+      "score": 4,
+      "elo_before": 1814.47,
+      "prob_win": 0.6573723612117754
+    },
+    "away": {
+      "code": "BIH",
+      "name": "Bosnia and Herzegovina",
+      "flag": "🇧🇦",
+      "score": 1,
+      "elo_before": 1603.14,
+      "prob_win": 0.11889460517419725
+    },
+    "prob_draw": 0.22373303361402733,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-18",
+    "match_id": "WC26:2026-06-18:MEX:KOR",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group A",
+    "is_neutral": true,
+    "home": {
+      "code": "MEX",
+      "name": "Mexico",
+      "flag": "🇲🇽",
+      "score": 1,
+      "elo_before": 1844.18,
+      "prob_win": 0.45840922041717636
+    },
+    "away": {
+      "code": "KOR",
+      "name": "Korea Republic",
+      "flag": "🇰🇷",
+      "score": 0,
+      "elo_before": 1792.55,
+      "prob_win": 0.24252598032138584
+    },
+    "prob_draw": 0.29906479926143775,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-18",
+    "match_id": "WC26:2026-06-18:CZE:RSA",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group A",
+    "is_neutral": true,
+    "home": {
+      "code": "CZE",
+      "name": "Czechia",
+      "flag": "🇨🇿",
+      "score": 1,
+      "elo_before": 1727.81,
+      "prob_win": 0.53453079723899
+    },
+    "away": {
+      "code": "RSA",
+      "name": "South Africa",
+      "flag": "🇿🇦",
+      "score": 1,
+      "elo_before": 1615.7,
+      "prob_win": 0.21754473941116367
+    },
+    "prob_draw": 0.24792446334984625,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-18",
+    "match_id": "WC26:2026-06-18:CAN:QAT",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group B",
+    "is_neutral": true,
+    "home": {
+      "code": "CAN",
+      "name": "Canada",
+      "flag": "🇨🇦",
+      "score": 6,
+      "elo_before": 1779.44,
+      "prob_win": 0.6985698748449027
+    },
+    "away": {
+      "code": "QAT",
+      "name": "Qatar",
+      "flag": "🇶🇦",
+      "score": 0,
+      "elo_before": 1558.05,
+      "prob_win": 0.08480934102812321
+    },
+    "prob_draw": 0.21662078412697416,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-17",
+    "match_id": "WC26:2026-06-17:UZB:COL",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group K",
+    "is_neutral": true,
+    "home": {
+      "code": "UZB",
+      "name": "Uzbekistan",
+      "flag": "🇺🇿",
+      "score": 1,
+      "elo_before": 1719.61,
+      "prob_win": 0.12476216902394721
+    },
+    "away": {
+      "code": "COL",
+      "name": "Colombia",
+      "flag": "🇨🇴",
+      "score": 3,
+      "elo_before": 1918.24,
+      "prob_win": 0.6478916527313419
+    },
+    "prob_draw": 0.2273461782447108,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-17",
+    "match_id": "WC26:2026-06-17:POR:COD",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group K",
+    "is_neutral": true,
+    "home": {
+      "code": "POR",
+      "name": "Portugal",
+      "flag": "🇵🇹",
+      "score": 1,
+      "elo_before": 1919.69,
+      "prob_win": 0.7254479584280605
+    },
+    "away": {
+      "code": "COD",
+      "name": "Congo DR",
+      "flag": "🇨🇩",
+      "score": 1,
+      "elo_before": 1654.94,
+      "prob_win": 0.07632345089618
+    },
+    "prob_draw": 0.19822859067575938,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-17",
+    "match_id": "WC26:2026-06-17:GHA:PAN",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group L",
+    "is_neutral": true,
+    "home": {
+      "code": "GHA",
+      "name": "Ghana",
+      "flag": "🇬🇭",
+      "score": 1,
+      "elo_before": 1576.04,
+      "prob_win": 0.187610569860039
+    },
+    "away": {
+      "code": "PAN",
+      "name": "Panama",
+      "flag": "🇵🇦",
+      "score": 0,
+      "elo_before": 1723.26,
+      "prob_win": 0.5985646613117727
+    },
+    "prob_draw": 0.21382476882818832,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "AWAY",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-17",
+    "match_id": "WC26:2026-06-17:ENG:CRO",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group L",
+    "is_neutral": true,
+    "home": {
+      "code": "ENG",
+      "name": "England",
+      "flag": "🏴",
+      "score": 4,
+      "elo_before": 1901.36,
+      "prob_win": 0.4953794870701045
+    },
+    "away": {
+      "code": "CRO",
+      "name": "Croatia",
+      "flag": "🇭🇷",
+      "score": 2,
+      "elo_before": 1856.45,
+      "prob_win": 0.2296685169742697
+    },
+    "prob_draw": 0.2749519959556258,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-16",
+    "match_id": "WC26:2026-06-16:IRQ:NOR",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group I",
+    "is_neutral": true,
+    "home": {
+      "code": "IRQ",
+      "name": "Iraq",
+      "flag": "🇮🇶",
+      "score": 1,
+      "elo_before": 1684.44,
+      "prob_win": 0.23105102497378055
+    },
+    "away": {
+      "code": "NOR",
+      "name": "Norway",
+      "flag": "🇳🇴",
+      "score": 4,
+      "elo_before": 1781.4,
+      "prob_win": 0.4745811276475627
+    },
+    "prob_draw": 0.2943678473786567,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-16",
+    "match_id": "WC26:2026-06-16:FRA:SEN",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group I",
+    "is_neutral": true,
+    "home": {
+      "code": "FRA",
+      "name": "France",
+      "flag": "🇫🇷",
+      "score": 3,
+      "elo_before": 1954.21,
+      "prob_win": 0.607420518477141
+    },
+    "away": {
+      "code": "SEN",
+      "name": "Senegal",
+      "flag": "🇸🇳",
+      "score": 1,
+      "elo_before": 1808.34,
+      "prob_win": 0.16595961607887508
+    },
+    "prob_draw": 0.22661986544398385,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-16",
+    "match_id": "WC26:2026-06-16:AUT:JOR",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group J",
+    "is_neutral": true,
+    "home": {
+      "code": "AUT",
+      "name": "Austria",
+      "flag": "🇦🇹",
+      "score": 3,
+      "elo_before": 1791.55,
+      "prob_win": 0.6672139156564336
+    },
+    "away": {
+      "code": "JOR",
+      "name": "Jordan",
+      "flag": "🇯🇴",
+      "score": 1,
+      "elo_before": 1661.23,
+      "prob_win": 0.1293649494584725
+    },
+    "prob_draw": 0.2034211348850939,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-16",
+    "match_id": "WC26:2026-06-16:ARG:ALG",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group J",
+    "is_neutral": true,
+    "home": {
+      "code": "ARG",
+      "name": "Argentina",
+      "flag": "🇦🇷",
+      "score": 3,
+      "elo_before": 2029.52,
+      "prob_win": 0.6705257909390896
+    },
+    "away": {
+      "code": "ALG",
+      "name": "Algeria",
+      "flag": "🇩🇿",
+      "score": 0,
+      "elo_before": 1809.21,
+      "prob_win": 0.10092857465114058
+    },
+    "prob_draw": 0.22854563440976977,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-15",
+    "match_id": "WC26:2026-06-15:KSA:URU",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group H",
+    "is_neutral": true,
+    "home": {
+      "code": "KSA",
+      "name": "Saudi Arabia",
+      "flag": "🇸🇦",
+      "score": 1,
+      "elo_before": 1637.66,
+      "prob_win": 0.11632295199090202
+    },
+    "away": {
+      "code": "URU",
+      "name": "Uruguay",
+      "flag": "🇺🇾",
+      "score": 1,
+      "elo_before": 1851.65,
+      "prob_win": 0.6603967982471541
+    },
+    "prob_draw": 0.2232802497619439,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "AWAY",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-15",
+    "match_id": "WC26:2026-06-15:IRN:NZL",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group G",
+    "is_neutral": true,
+    "home": {
+      "code": "IRN",
+      "name": "IR Iran",
+      "flag": "🇮🇷",
+      "score": 2,
+      "elo_before": 1812.87,
+      "prob_win": 0.7132346431627652
+    },
+    "away": {
+      "code": "NZL",
+      "name": "New Zealand",
+      "flag": "🇳🇿",
+      "score": 2,
+      "elo_before": 1617.65,
+      "prob_win": 0.09528654141095862
+    },
+    "prob_draw": 0.19147881542627615,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-15",
+    "match_id": "WC26:2026-06-15:ESP:CPV",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group H",
+    "is_neutral": true,
+    "home": {
+      "code": "ESP",
+      "name": "Spain",
+      "flag": "🇪🇸",
+      "score": 0,
+      "elo_before": 2004.91,
+      "prob_win": 0.8721575779880762
+    },
+    "away": {
+      "code": "CPV",
+      "name": "Cabo Verde",
+      "flag": "🇨🇻",
+      "score": 0,
+      "elo_before": 1611.05,
+      "prob_win": 0.024135847168224048
+    },
+    "prob_draw": 0.10370657484369973,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-15",
+    "match_id": "WC26:2026-06-15:BEL:EGY",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group G",
+    "is_neutral": true,
+    "home": {
+      "code": "BEL",
+      "name": "Belgium",
+      "flag": "🇧🇪",
+      "score": 1,
+      "elo_before": 1862.82,
+      "prob_win": 0.5362926039853111
+    },
+    "away": {
+      "code": "EGY",
+      "name": "Egypt",
+      "flag": "🇪🇬",
+      "score": 1,
+      "elo_before": 1736.08,
+      "prob_win": 0.19835100331656608
+    },
+    "prob_draw": 0.2653563926981229,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-14",
+    "match_id": "WC26:2026-06-14:SWE:TUN",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group F",
+    "is_neutral": true,
+    "home": {
+      "code": "SWE",
+      "name": "Sweden",
+      "flag": "🇸🇪",
+      "score": 5,
+      "elo_before": 1716.03,
+      "prob_win": 0.4124236879056837
+    },
+    "away": {
+      "code": "TUN",
+      "name": "Tunisia",
+      "flag": "🇹🇳",
+      "score": 1,
+      "elo_before": 1685.17,
+      "prob_win": 0.3257180999606591
+    },
+    "prob_draw": 0.26185821213365723,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-14",
+    "match_id": "WC26:2026-06-14:NED:JPN",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group F",
+    "is_neutral": true,
+    "home": {
+      "code": "NED",
+      "name": "Netherlands",
+      "flag": "🇳🇱",
+      "score": 2,
+      "elo_before": 1876.61,
+      "prob_win": 0.33046518638340655
+    },
+    "away": {
+      "code": "JPN",
+      "name": "Japan",
+      "flag": "🇯🇵",
+      "score": 2,
+      "elo_before": 1866.31,
+      "prob_win": 0.341091743852848
+    },
+    "prob_draw": 0.3284430697637454,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "AWAY",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-14",
+    "match_id": "WC26:2026-06-14:GER:CUW",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group E",
+    "is_neutral": true,
+    "home": {
+      "code": "GER",
+      "name": "Germany",
+      "flag": "🇩🇪",
+      "score": 7,
+      "elo_before": 1891.61,
+      "prob_win": 0.8797009073188504
+    },
+    "away": {
+      "code": "CUW",
+      "name": "Curaçao",
+      "flag": "🇨🇼",
+      "score": 1,
+      "elo_before": 1511.33,
+      "prob_win": 0.02821344331409511
+    },
+    "prob_draw": 0.09208564936705443,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-14",
+    "match_id": "WC26:2026-06-14:CIV:ECU",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group E",
+    "is_neutral": true,
+    "home": {
+      "code": "CIV",
+      "name": "Côte d'Ivoire",
+      "flag": "🇨🇮",
+      "score": 1,
+      "elo_before": 1744.39,
+      "prob_win": 0.1820710467900407
+    },
+    "away": {
+      "code": "ECU",
+      "name": "Ecuador",
+      "flag": "🇪🇨",
+      "score": 0,
+      "elo_before": 1872.69,
+      "prob_win": 0.5436339668754214
+    },
+    "prob_draw": 0.27429498633453786,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "AWAY",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-13",
+    "match_id": "WC26:2026-06-13:QAT:SUI",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group B",
+    "is_neutral": true,
+    "home": {
+      "code": "QAT",
+      "name": "Qatar",
+      "flag": "🇶🇦",
+      "score": 1,
+      "elo_before": 1558.05,
+      "prob_win": 0.09370430812203182
+    },
+    "away": {
+      "code": "SUI",
+      "name": "Switzerland",
+      "flag": "🇨🇭",
+      "score": 1,
+      "elo_before": 1814.47,
+      "prob_win": 0.6854520151192863
+    },
+    "prob_draw": 0.22084367675868186,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "AWAY",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-13",
+    "match_id": "WC26:2026-06-13:HAI:SCO",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group C",
+    "is_neutral": true,
+    "home": {
+      "code": "HAI",
+      "name": "Haiti",
+      "flag": "🇭🇹",
+      "score": 0,
+      "elo_before": 1615.2,
+      "prob_win": 0.2395204794485161
+    },
+    "away": {
+      "code": "SCO",
+      "name": "Scotland",
+      "flag": "🏴",
+      "score": 1,
+      "elo_before": 1707.56,
+      "prob_win": 0.4756522437828462
+    },
+    "prob_draw": 0.2848272767686377,
+    "actual_outcome": "AWAY",
+    "predicted_outcome": "AWAY",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-13",
+    "match_id": "WC26:2026-06-13:BRA:MAR",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group C",
+    "is_neutral": true,
+    "home": {
+      "code": "BRA",
+      "name": "Brazil",
+      "flag": "🇧🇷",
+      "score": 1,
+      "elo_before": 1945.3,
+      "prob_win": 0.4665716913110177
+    },
+    "away": {
+      "code": "MAR",
+      "name": "Morocco",
+      "flag": "🇲🇦",
+      "score": 1,
+      "elo_before": 1857.4,
+      "prob_win": 0.27082865471642126
+    },
+    "prob_draw": 0.2625996539725609,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-13",
+    "match_id": "WC26:2026-06-13:AUS:TUR",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group D",
+    "is_neutral": true,
+    "home": {
+      "code": "AUS",
+      "name": "Australia",
+      "flag": "🇦🇺",
+      "score": 2,
+      "elo_before": 1775.49,
+      "prob_win": 0.2743048564303198
+    },
+    "away": {
+      "code": "TUR",
+      "name": "Türkiye",
+      "flag": "🇹🇷",
+      "score": 0,
+      "elo_before": 1819.93,
+      "prob_win": 0.4291890396781899
+    },
+    "prob_draw": 0.29650610389149035,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "AWAY",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-12",
+    "match_id": "WC26:2026-06-12:USA:PAR",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group D",
+    "is_neutral": true,
+    "home": {
+      "code": "USA",
+      "name": "USA",
+      "flag": "🇺🇸",
+      "score": 4,
+      "elo_before": 1740.24,
+      "prob_win": 0.2683172750245295
+    },
+    "away": {
+      "code": "PAR",
+      "name": "Paraguay",
+      "flag": "🇵🇾",
+      "score": 1,
+      "elo_before": 1776.74,
+      "prob_win": 0.4934538613367228
+    },
+    "prob_draw": 0.2382288636387477,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "AWAY",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-12",
+    "match_id": "WC26:2026-06-12:CAN:BIH",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group B",
+    "is_neutral": true,
+    "home": {
+      "code": "CAN",
+      "name": "Canada",
+      "flag": "🇨🇦",
+      "score": 1,
+      "elo_before": 1779.44,
+      "prob_win": 0.6217931336806455
+    },
+    "away": {
+      "code": "BIH",
+      "name": "Bosnia and Herzegovina",
+      "flag": "🇧🇦",
+      "score": 1,
+      "elo_before": 1603.14,
+      "prob_win": 0.122418812754045
+    },
+    "prob_draw": 0.2557880535653095,
+    "actual_outcome": "DRAW",
+    "predicted_outcome": "HOME",
+    "was_correct": false,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-11",
+    "match_id": "WC26:2026-06-11:MEX:RSA",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group A",
+    "is_neutral": true,
+    "home": {
+      "code": "MEX",
+      "name": "Mexico",
+      "flag": "🇲🇽",
+      "score": 2,
+      "elo_before": 1844.18,
+      "prob_win": 0.7016925051890789
+    },
+    "away": {
+      "code": "RSA",
+      "name": "South Africa",
+      "flag": "🇿🇦",
+      "score": 0,
+      "elo_before": 1615.7,
+      "prob_win": 0.08282394815924124
+    },
+    "prob_draw": 0.21548354665167987,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  },
+  {
+    "date": "2026-06-11",
+    "match_id": "WC26:2026-06-11:KOR:CZE",
+    "tournament": "FIFA World Cup 2026",
+    "stage": "Group A",
+    "is_neutral": true,
+    "home": {
+      "code": "KOR",
+      "name": "Korea Republic",
+      "flag": "🇰🇷",
+      "score": 2,
+      "elo_before": 1792.55,
+      "prob_win": 0.47551535976303344
+    },
+    "away": {
+      "code": "CZE",
+      "name": "Czechia",
+      "flag": "🇨🇿",
+      "score": 1,
+      "elo_before": 1727.81,
+      "prob_win": 0.2589358712958524
+    },
+    "prob_draw": 0.26554876894111423,
+    "actual_outcome": "HOME",
+    "predicted_outcome": "HOME",
+    "was_correct": true,
+    "source": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/match-report-hub.php",
+    "score_after_extra_time": null,
+    "penalties": null
+  }
+]

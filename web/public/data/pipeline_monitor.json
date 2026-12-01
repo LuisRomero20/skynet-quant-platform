@@ -1,0 +1,85 @@
+{
+  "execution_status": "SNAPSHOT_VERIFIED",
+  "total_records_processed": 104,
+  "checks_passed": 6,
+  "total_checks": 6,
+  "checks": [
+    {
+      "name": "Fixture count and identity",
+      "passed": true,
+      "severity": "AUDIT",
+      "details": "104 unique fixtures reconciled to FIFA reports."
+    },
+    {
+      "name": "Group and knockout split",
+      "passed": true,
+      "severity": "AUDIT",
+      "details": "72 group and 32 knockout matches."
+    },
+    {
+      "name": "Teams",
+      "passed": true,
+      "severity": "AUDIT",
+      "details": "48 unique participant codes."
+    },
+    {
+      "name": "Goals without shootouts",
+      "passed": true,
+      "severity": "AUDIT",
+      "details": "308 total goals, matching FIFA."
+    },
+    {
+      "name": "Chronological boundary",
+      "passed": true,
+      "severity": "AUDIT",
+      "details": "Training ends before the tournament."
+    },
+    {
+      "name": "Probability mass",
+      "passed": true,
+      "severity": "AUDIT",
+      "details": "All 104 sets of 1X2 probabilities sum to one."
+    }
+  ],
+  "lineage_stages": [
+    {
+      "stage": "SOURCE",
+      "sources": [
+        "FIFA Training Centre",
+        "OpenFootball timing and 90-minute splits"
+      ]
+    },
+    {
+      "stage": "RECONCILE",
+      "operations": [
+        "Normalize team identifiers",
+        "Match final results and shootouts"
+      ],
+      "count": 104
+    },
+    {
+      "stage": "TRAIN",
+      "models": [
+        "Logistic regression",
+        "Historical Elo and recent form"
+      ],
+      "cutoff": "2026-06-10"
+    },
+    {
+      "stage": "EVALUATE",
+      "metrics": [
+        "Accuracy",
+        "Brier",
+        "Log loss"
+      ],
+      "count": 104
+    },
+    {
+      "stage": "SERVE",
+      "operations": [
+        "Read-only JSON",
+        "Next.js portfolio lab"
+      ]
+    }
+  ]
+}

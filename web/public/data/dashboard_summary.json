@@ -1,0 +1,11 @@
+{
+  "platform_name": "Skynet Quant Intelligence Platform",
+  "version": "World Cup 2026 case study",
+  "last_data_update": "2026-12-01",
+  "kpis": {
+    "official_world_cup_matches": 104,
+    "training_rows": 25342,
+    "official_world_cup_teams": 48
+  },
+  "scope": "Reconciled World Cup final scores and retrospective evaluation. Not a live data feed."
+}

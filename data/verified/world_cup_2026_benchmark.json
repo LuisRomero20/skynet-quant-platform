@@ -1,0 +1,69 @@
+{
+  "train_cutoff_exclusive": "2026-06-11",
+  "training_rows": 25342,
+  "historical_rows_for_ratings": 49402,
+  "historical_identical_repeats_collapsed": 1,
+  "historical_conflicting_fixture_keys_excluded": 1,
+  "last_historical_outcome": "2026-06-10",
+  "label": "full time, after 90 minutes plus added time, excluding extra time and shootouts",
+  "feature_policy": "Ratings and form enter each historical date before every match that day. Frozen before the World Cup and not updated during the tournament. All World Cup fixtures are treated as neutral.",
+  "selected_model": "logistic_elo_form",
+  "selection_metric": "log loss, prior years only",
+  "development": {
+    "logistic_elo_form": {
+      "n": 3255,
+      "correct": 1937,
+      "accuracy": 0.595084485407066,
+      "log_loss": 0.8914675664303094,
+      "multiclass_brier": 0.524022767307602
+    },
+    "random_forest_elo_form": {
+      "n": 3255,
+      "correct": 1935,
+      "accuracy": 0.5944700460829493,
+      "log_loss": 0.8997894924210788,
+      "multiclass_brier": 0.5287469987473901
+    }
+  },
+  "development_train_rows": 20775,
+  "development_validation_rows": 3255,
+  "development_validation_dates": [
+    "2022-01-01",
+    "2024-12-31"
+  ],
+  "world_cup_holdout": {
+    "trained_model": {
+      "n": 104,
+      "correct": 61,
+      "accuracy": 0.5865384615384616,
+      "log_loss": 0.895751600758087,
+      "multiclass_brier": 0.5352303851879188
+    },
+    "historical_priors": {
+      "n": 104,
+      "correct": 46,
+      "accuracy": 0.4423076923076923,
+      "log_loss": 1.0790093758970043,
+      "multiclass_brier": 0.6525397234997121
+    },
+    "uniform": {
+      "n": 104,
+      "correct": 29,
+      "accuracy": 0.27884615384615385,
+      "log_loss": 1.0986122886681096,
+      "multiclass_brier": 0.6666666666666667
+    }
+  },
+  "history_sha256": "7baff5ebedb67517f781a7a748131218bc131eae22b7934f7632893bb2611e7d",
+  "fixture_sha256": "0eb46370644be9491355c3df7416a10408d68557027a415e27ec51805e76d790",
+  "versions": {
+    "python": "3.13.7",
+    "scikit_learn": "1.9.0",
+    "numpy": "2.4.6"
+  },
+  "limitations": [
+    "Historical training archive was not verified match by match.",
+    "90-minute score splits and dates come from the corroborating public source.",
+    "Retrospective benchmark, not issued before tournament and not approved by FIFA."
+  ]
+}

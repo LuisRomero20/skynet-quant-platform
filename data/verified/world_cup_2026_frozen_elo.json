@@ -1,0 +1,242 @@
+[
+  {
+    "code": "ARG",
+    "name_en": "Argentina",
+    "elo": 2029.52
+  },
+  {
+    "code": "ESP",
+    "name_en": "Spain",
+    "elo": 2004.91
+  },
+  {
+    "code": "FRA",
+    "name_en": "France",
+    "elo": 1954.21
+  },
+  {
+    "code": "BRA",
+    "name_en": "Brazil",
+    "elo": 1945.3
+  },
+  {
+    "code": "POR",
+    "name_en": "Portugal",
+    "elo": 1919.69
+  },
+  {
+    "code": "COL",
+    "name_en": "Colombia",
+    "elo": 1918.24
+  },
+  {
+    "code": "ENG",
+    "name_en": "England",
+    "elo": 1901.36
+  },
+  {
+    "code": "GER",
+    "name_en": "Germany",
+    "elo": 1891.61
+  },
+  {
+    "code": "NED",
+    "name_en": "Netherlands",
+    "elo": 1876.61
+  },
+  {
+    "code": "ECU",
+    "name_en": "Ecuador",
+    "elo": 1872.69
+  },
+  {
+    "code": "JPN",
+    "name_en": "Japan",
+    "elo": 1866.31
+  },
+  {
+    "code": "BEL",
+    "name_en": "Belgium",
+    "elo": 1862.82
+  },
+  {
+    "code": "MAR",
+    "name_en": "Morocco",
+    "elo": 1857.4
+  },
+  {
+    "code": "CRO",
+    "name_en": "Croatia",
+    "elo": 1856.45
+  },
+  {
+    "code": "URU",
+    "name_en": "Uruguay",
+    "elo": 1851.65
+  },
+  {
+    "code": "MEX",
+    "name_en": "Mexico",
+    "elo": 1844.18
+  },
+  {
+    "code": "TUR",
+    "name_en": "T\u00fcrkiye",
+    "elo": 1819.93
+  },
+  {
+    "code": "SUI",
+    "name_en": "Switzerland",
+    "elo": 1814.47
+  },
+  {
+    "code": "IRN",
+    "name_en": "IR Iran",
+    "elo": 1812.87
+  },
+  {
+    "code": "ALG",
+    "name_en": "Algeria",
+    "elo": 1809.21
+  },
+  {
+    "code": "SEN",
+    "name_en": "Senegal",
+    "elo": 1808.34
+  },
+  {
+    "code": "KOR",
+    "name_en": "Korea Republic",
+    "elo": 1792.55
+  },
+  {
+    "code": "AUT",
+    "name_en": "Austria",
+    "elo": 1791.55
+  },
+  {
+    "code": "NOR",
+    "name_en": "Norway",
+    "elo": 1781.4
+  },
+  {
+    "code": "CAN",
+    "name_en": "Canada",
+    "elo": 1779.44
+  },
+  {
+    "code": "PAR",
+    "name_en": "Paraguay",
+    "elo": 1776.74
+  },
+  {
+    "code": "AUS",
+    "name_en": "Australia",
+    "elo": 1775.49
+  },
+  {
+    "code": "CIV",
+    "name_en": "C\u00f4te d'Ivoire",
+    "elo": 1744.39
+  },
+  {
+    "code": "USA",
+    "name_en": "USA",
+    "elo": 1740.24
+  },
+  {
+    "code": "EGY",
+    "name_en": "Egypt",
+    "elo": 1736.08
+  },
+  {
+    "code": "CZE",
+    "name_en": "Czechia",
+    "elo": 1727.81
+  },
+  {
+    "code": "PAN",
+    "name_en": "Panama",
+    "elo": 1723.26
+  },
+  {
+    "code": "UZB",
+    "name_en": "Uzbekistan",
+    "elo": 1719.61
+  },
+  {
+    "code": "SWE",
+    "name_en": "Sweden",
+    "elo": 1716.03
+  },
+  {
+    "code": "SCO",
+    "name_en": "Scotland",
+    "elo": 1707.56
+  },
+  {
+    "code": "TUN",
+    "name_en": "Tunisia",
+    "elo": 1685.17
+  },
+  {
+    "code": "IRQ",
+    "name_en": "Iraq",
+    "elo": 1684.44
+  },
+  {
+    "code": "JOR",
+    "name_en": "Jordan",
+    "elo": 1661.23
+  },
+  {
+    "code": "COD",
+    "name_en": "Congo DR",
+    "elo": 1654.94
+  },
+  {
+    "code": "KSA",
+    "name_en": "Saudi Arabia",
+    "elo": 1637.66
+  },
+  {
+    "code": "NZL",
+    "name_en": "New Zealand",
+    "elo": 1617.65
+  },
+  {
+    "code": "RSA",
+    "name_en": "South Africa",
+    "elo": 1615.7
+  },
+  {
+    "code": "HAI",
+    "name_en": "Haiti",
+    "elo": 1615.2
+  },
+  {
+    "code": "CPV",
+    "name_en": "Cabo Verde",
+    "elo": 1611.05
+  },
+  {
+    "code": "BIH",
+    "name_en": "Bosnia and Herzegovina",
+    "elo": 1603.14
+  },
+  {
+    "code": "GHA",
+    "name_en": "Ghana",
+    "elo": 1576.04
+  },
+  {
+    "code": "QAT",
+    "name_en": "Qatar",
+    "elo": 1558.05
+  },
+  {
+    "code": "CUW",
+    "name_en": "Cura\u00e7ao",
+    "elo": 1511.33
+  }
+]
